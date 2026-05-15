@@ -1,0 +1,2005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Laws PYQ Answers - LLB 6th Semester | MJPRU</title>
+    <style>
+        /* ===== PAGE SETUP FOR A4 PRINTING ===== */
+        @page {
+            size: A4;
+            margin: 2cm 1.8cm 2cm 1.8cm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 12pt;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fff;
+            padding: 20px;
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+            body {
+                padding: 0;
+                font-size: 11pt;
+                line-height: 1.6;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .topic-section {
+                page-break-before: always;
+            }
+            .topic-section:first-of-type {
+                page-break-before: avoid;
+            }
+            .flowchart-container {
+                page-break-inside: avoid;
+            }
+            .case-law-box {
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                page-break-after: avoid;
+            }
+            .conclusion-box {
+                page-break-inside: avoid;
+            }
+        }
+
+        /* ===== COVER PAGE ===== */
+        .cover-page {
+            text-align: center;
+            padding: 60px 20px;
+            border: 4px double #1a237e;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8eaf6 100%);
+        }
+
+        .cover-page h1 {
+            font-size: 28pt;
+            color: #1a237e;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .cover-page h2 {
+            font-size: 18pt;
+            color: #283593;
+            margin-bottom: 10px;
+            border: none;
+            padding: 0;
+        }
+
+        .cover-page h3 {
+            font-size: 14pt;
+            color: #3949ab;
+            margin-bottom: 8px;
+        }
+
+        .cover-page p {
+            font-size: 12pt;
+            color: #424242;
+            margin: 5px 0;
+        }
+
+        .cover-page .subtitle {
+            font-size: 13pt;
+            color: #5c6bc0;
+            font-style: italic;
+            margin-top: 20px;
+        }
+
+        /* ===== TOPIC SECTIONS ===== */
+        .topic-section {
+            page-break-before: always;
+            padding-top: 10px;
+        }
+
+        /* ===== HEADINGS ===== */
+        h2.topic-title {
+            font-size: 18pt;
+            color: #1a237e;
+            border-bottom: 3px solid #1a237e;
+            padding-bottom: 8px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .topic-number {
+            display: inline-block;
+            background: #1a237e;
+            color: white;
+            padding: 2px 12px;
+            border-radius: 4px;
+            font-size: 11pt;
+            margin-bottom: 5px;
+        }
+
+        .question-box {
+            background: #fff3e0;
+            border-left: 5px solid #e65100;
+            padding: 12px 15px;
+            margin: 12px 0 20px 0;
+            font-style: italic;
+            color: #bf360c;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .question-box strong {
+            color: #e65100;
+        }
+
+        .pyq-tag {
+            display: inline-block;
+            background: #e65100;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 9pt;
+            font-style: normal;
+            margin-left: 5px;
+        }
+
+        h3 {
+            font-size: 14pt;
+            color: #1565c0;
+            margin: 18px 0 10px 0;
+            border-bottom: 1px solid #bbdefb;
+            padding-bottom: 4px;
+        }
+
+        h4 {
+            font-size: 12pt;
+            color: #1976d2;
+            margin: 12px 0 8px 0;
+        }
+
+        /* ===== CONTENT STYLING ===== */
+        p {
+            margin: 8px 0;
+            text-align: justify;
+        }
+
+        strong {
+            color: #1a237e;
+        }
+
+        /* ===== NUMBERED POINTS ===== */
+        .point {
+            margin: 8px 0 8px 20px;
+            padding-left: 5px;
+        }
+
+        .point-title {
+            font-weight: bold;
+            color: #283593;
+        }
+
+        /* ===== CASE LAW BOX ===== */
+        .case-law-box {
+            background: #f3e5f5;
+            border-left: 5px solid #6a1b9a;
+            padding: 12px 15px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .case-law-box h3 {
+            color: #6a1b9a;
+            border-bottom: 1px solid #ce93d8;
+            margin-top: 0;
+            font-size: 13pt;
+        }
+
+        .case-law-box .case {
+            margin: 8px 0;
+            padding: 5px 0;
+            border-bottom: 1px dashed #e1bee7;
+        }
+
+        .case-law-box .case:last-child {
+            border-bottom: none;
+        }
+
+        .case-name {
+            font-weight: bold;
+            color: #4a148c;
+        }
+
+        /* ===== CONCLUSION BOX ===== */
+        .conclusion-box {
+            background: #e8f5e9;
+            border-left: 5px solid #2e7d32;
+            padding: 12px 15px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .conclusion-box h3 {
+            color: #2e7d32;
+            border-bottom: 1px solid #a5d6a7;
+            margin-top: 0;
+        }
+
+        /* ===== FLOWCHART STYLING ===== */
+        .flowchart-container {
+            margin: 20px 0;
+            padding: 15px;
+            background: #fafafa;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+        }
+
+        .flowchart-title {
+            text-align: center;
+            font-size: 12pt;
+            font-weight: bold;
+            color: #1a237e;
+            margin-bottom: 15px;
+            padding: 5px;
+            background: #e8eaf6;
+            border-radius: 6px;
+        }
+
+        .flow-box {
+            background: #e3f2fd;
+            border: 2px solid #1565c0;
+            border-radius: 10px;
+            padding: 10px 15px;
+            margin: 8px auto;
+            text-align: center;
+            max-width: 85%;
+            font-size: 11pt;
+            font-weight: bold;
+            color: #0d47a1;
+        }
+
+        .flow-box.highlight {
+            background: #fff9c4;
+            border-color: #f57f17;
+            color: #e65100;
+        }
+
+        .flow-box.success {
+            background: #e8f5e9;
+            border-color: #2e7d32;
+            color: #1b5e20;
+        }
+
+        .flow-box.danger {
+            background: #fce4ec;
+            border-color: #c62828;
+            color: #b71c1c;
+        }
+
+        .flow-box.purple {
+            background: #f3e5f5;
+            border-color: #6a1b9a;
+            color: #4a148c;
+        }
+
+        .flow-arrow {
+            text-align: center;
+            font-size: 18pt;
+            margin: 3px 0;
+            color: #1565c0;
+        }
+
+        .flow-split {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 10px 0;
+        }
+
+        .flow-split .flow-box {
+            flex: 1;
+            min-width: 180px;
+            max-width: 45%;
+        }
+
+        .flow-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 10px 0;
+        }
+
+        .flow-grid .flow-box {
+            max-width: 100%;
+        }
+
+        .flow-grid-3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+            margin: 10px 0;
+        }
+
+        .flow-grid-3 .flow-box {
+            max-width: 100%;
+            font-size: 10pt;
+        }
+
+        /* ===== TABLE STYLING ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 11pt;
+        }
+
+        th {
+            background: #1a237e;
+            color: white;
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        td {
+            padding: 7px 10px;
+            border: 1px solid #bdbdbd;
+        }
+
+        tr:nth-child(even) {
+            background: #f5f5f5;
+        }
+
+        tr:hover {
+            background: #e3f2fd;
+        }
+
+        /* ===== TABLE OF CONTENTS ===== */
+        .toc {
+            background: #f8f9ff;
+            border: 2px solid #1a237e;
+            border-radius: 10px;
+            padding: 20px 25px;
+            margin: 20px 0;
+        }
+
+        .toc h2 {
+            color: #1a237e;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 16pt;
+            border: none;
+            padding: 0;
+        }
+
+        .toc-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px dotted #9fa8da;
+        }
+
+        .toc-item:last-child {
+            border-bottom: none;
+        }
+
+        .toc-topic {
+            color: #283593;
+            font-weight: bold;
+        }
+
+        .toc-pyq {
+            color: #e65100;
+            font-size: 10pt;
+        }
+
+        /* ===== LISTS ===== */
+        ul, ol {
+            margin: 8px 0 8px 25px;
+        }
+
+        li {
+            margin: 4px 0;
+        }
+
+        /* ===== SECTION DIVIDER ===== */
+        .section-divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #1a237e, #5c6bc0, #1a237e);
+            margin: 25px 0;
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- ===== COVER PAGE ===== -->
+<div class="cover-page">
+    <p style="font-size:40pt;">&#9878;</p>
+    <h1>Land Laws</h1>
+    <h2>Complete Previous Year Question Answers</h2>
+    <h3>U.P. Revenue Code, 2006 &amp; Allied Laws</h3>
+    <hr style="margin:20px auto; width:60%; border:1px solid #5c6bc0;">
+    <p><strong>Programme:</strong> LLB (3-Year) &mdash; 6th Semester</p>
+    <p><strong>University:</strong> Mahatma Jyotiba Phule Rohilkhand University (MJPRU)</p>
+    <p><strong>Papers Covered:</strong> 2022, 2023 &amp; 2024</p>
+    <p><strong>Total Topics:</strong> 16 (All PYQ Topics Merged)</p>
+    <p class="subtitle">&#128218; Comprehensive Answers with Flowcharts, Case Laws &amp; Analysis</p>
+</div>
+
+<!-- ===== TABLE OF CONTENTS ===== -->
+<div class="toc">
+    <h2>&#128203; Table of Contents</h2>
+    <div class="toc-item"><span class="toc-topic">1. U.P. Zamindari Abolition &amp; Land Reforms Act, 1950</span><span class="toc-pyq">2022 Q1, Q2</span></div>
+    <div class="toc-item"><span class="toc-topic">2. Ejectment &mdash; Definition, Grounds &amp; Procedure</span><span class="toc-pyq">2023 Q3, 2022 Q6, 2024 Q5</span></div>
+    <div class="toc-item"><span class="toc-topic">3. Bhumidhar &mdash; Rights, Restrictions &amp; Extinguishment</span><span class="toc-pyq">2023 Q2, 2022 Q4, 2024 Q2</span></div>
+    <div class="toc-item"><span class="toc-topic">4. Mutation &mdash; Procedure, Evidentiary Value &amp; Consequences</span><span class="toc-pyq">2023 Q6, 2024 Q3, 2022 Q10c</span></div>
+    <div class="toc-item"><span class="toc-topic">5. Land Management Committee</span><span class="toc-pyq">2023 Q7, 2024 Q6, 2022 Q10d</span></div>
+    <div class="toc-item"><span class="toc-topic">6. Gram Sabha &mdash; Constitution, Functions &amp; Properties</span><span class="toc-pyq">2023 Q1, 2024 Q9, 2022 Q3</span></div>
+    <div class="toc-item"><span class="toc-topic">7. Revenue Board &mdash; Constitution, Jurisdiction &amp; Powers</span><span class="toc-pyq">2023 Q9, 2022 Q7</span></div>
+    <div class="toc-item"><span class="toc-topic">8. Land Revenue &mdash; Recovery &amp; Arrears</span><span class="toc-pyq">2023 Q4, 2023 Q8</span></div>
+    <div class="toc-item"><span class="toc-topic">9. U.P. Revenue Code, 2006 &mdash; Objects &amp; Success</span><span class="toc-pyq">2024 Q1</span></div>
+    <div class="toc-item"><span class="toc-topic">10. Appeal &amp; Revision in Revenue Matters</span><span class="toc-pyq">2023 Q5</span></div>
+    <div class="toc-item"><span class="toc-topic">11. Boundary Marks &amp; Boundary Disputes</span><span class="toc-pyq">2023 Q10, 2024 Q4</span></div>
+    <div class="toc-item"><span class="toc-topic">12. Consolidation of Holdings Act, 1953</span><span class="toc-pyq">2022 Q9, 2024 Q8</span></div>
+    <div class="toc-item"><span class="toc-topic">13. Asami &mdash; Who becomes Asami</span><span class="toc-pyq">2022 Q5</span></div>
+    <div class="toc-item"><span class="toc-topic">14. Record of Rights vs Annual Register</span><span class="toc-pyq">2022 Q8</span></div>
+    <div class="toc-item"><span class="toc-topic">15. Conversion of Land Use</span><span class="toc-pyq">2024 Q7</span></div>
+    <div class="toc-item"><span class="toc-topic">16. Short Notes &mdash; Estate, Abandonment &amp; Surrender</span><span class="toc-pyq">2024 Q10</span></div>
+</div>
+
+
+<!-- ===== TOPIC 1 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 1</span>
+    <h2 class="topic-title">U.P. Zamindari Abolition &amp; Land Reforms Act, 1950</h2>
+    <div class="question-box">
+        <strong>Q:</strong> Discuss the aims and objectives of U.P. Zamindari Abolition &amp; Land Reforms Act, 1950. How far the Act has achieved its objectives? Also mention the consequences of vesting of estates.
+        <span class="pyq-tag">2022 Q1</span><span class="pyq-tag">2022 Q2</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>The U.P. Zamindari Abolition and Land Reforms Act, 1950 (U.P. Act No. 1 of 1951) is one of the most revolutionary pieces of agrarian legislation in independent India. Before independence, the land tenure system in Uttar Pradesh was based on the exploitative <strong>Zamindari system</strong> introduced by the British through the <strong>Permanent Settlement of 1793</strong>. Zamindars acted as intermediaries between the State and actual cultivators, who had no ownership rights and faced arbitrary rent increases and perpetual insecurity.</p>
+    <p>After independence, the <strong>Constitution of India</strong> under <strong>Article 39(b) and (c)</strong> directed the State to ensure equitable distribution of material resources. The U.P. government enacted this landmark Act to abolish the Zamindari system and establish a direct relationship between the State and the tiller. The Act is also linked with <strong>Article 14</strong> (Right to Equality), <strong>Article 38</strong> (social order for welfare), and <strong>Article 46</strong> (protection of weaker sections). The <strong>First Amendment Act, 1951</strong> added Articles 31A, 31B and the Ninth Schedule to protect such agrarian reform legislation.</p>
+
+    <h3>&#127919; Aims and Objectives of the Act</h3>
+    <p><strong>(1) Abolition of Zamindari System</strong> &mdash; To abolish all intermediaries (Zamindars, Talukdars, Jagirdars) between the State and the cultivator, removing the parasitic class of landlords.</p>
+    <p><strong>(2) Direct Relationship Between State and Tiller</strong> &mdash; To create a direct legal relationship between the State and the actual cultivator, eliminating all layers of intermediaries.</p>
+    <p><strong>(3) Conferring Ownership Rights on Cultivators</strong> &mdash; Tenants previously at the mercy of Zamindars were to be given Bhumidhari rights (ownership) over their land, ensuring security of tenure.</p>
+    <p><strong>(4) Social Justice and Equity</strong> &mdash; To redistribute land from large landholders to landless cultivators, reducing rural inequality and poverty.</p>
+    <p><strong>(5) Increase in Agricultural Productivity</strong> &mdash; By providing security of tenure and ownership, the Act intended to motivate cultivators to invest in land improvement.</p>
+    <p><strong>(6) Abolition of Feudal Exploitation</strong> &mdash; To end rack-renting, illegal levies (nazrana), forced labour (begar), and arbitrary evictions.</p>
+    <p><strong>(7) Implementation of Constitutional Mandate</strong> &mdash; To implement the vision of Articles 14, 38, 39(b), 39(c), and 46 of the Constitution.</p>
+
+    <h3>&#9878; Consequences of Vesting of Estates</h3>
+    <p>Under <strong>Section 4</strong> of the Act, all estates in U.P. were vested in the State Government. The consequences:</p>
+    <p><strong>(1) Cessation of Intermediary Rights (Section 6)</strong> &mdash; All rights, titles, and interests of intermediaries ceased. Zamindars lost all proprietary rights.</p>
+    <p><strong>(2) Compensation to Intermediaries (Sections 27-30)</strong> &mdash; Compensation was paid based on a graded formula. Upheld in <em>Surya Pal Singh v. State of U.P. (AIR 1952)</em>.</p>
+    <p><strong>(3) Intermediaries Became Bhumidhars (Section 18)</strong> &mdash; Former intermediaries in personal cultivation of sir/khudkasht land became Bhumidhars.</p>
+    <p><strong>(4) Tenants Acquired Bhumidhari Rights</strong> &mdash; Existing tenants were elevated to Bhumidhar status with transferable or non-transferable rights.</p>
+    <p><strong>(5) Common Lands Vested in Gaon Sabha</strong> &mdash; Forests, waste lands, fisheries, trees, wells were vested in the Gaon Sabha for village benefit.</p>
+    <p><strong>(6) New Tenure Classification</strong> &mdash; Simplified classification: Bhumidhar (transferable rights), Bhumidhar (non-transferable rights), and Asami (tenant).</p>
+    <p><strong>(7) Abolition of Illegal Exactions</strong> &mdash; All forms of nazrana, begar, and arbitrary cesses were abolished.</p>
+
+    <h3>&#128200; Achievement of Objectives</h3>
+    <h4>&#9989; Successes:</h4>
+    <ul>
+        <li>Zamindari system completely abolished &mdash; over 20 lakh intermediaries eliminated</li>
+        <li>About 2 crore cultivators received land rights</li>
+        <li>Feudal exploitation including begar and nazrana ended</li>
+        <li>Agricultural productivity increased due to security of tenure</li>
+        <li>Rural social structure transformed significantly</li>
+    </ul>
+    <h4>&#10060; Shortcomings:</h4>
+    <ul>
+        <li>Many Zamindars retained large lands through benami transactions</li>
+        <li>Land ceiling provisions evaded using family partitions</li>
+        <li>Landless labourers did not receive significant benefit</li>
+        <li>Implementation was slow and bureaucratic</li>
+        <li>Compensation process led to prolonged litigation</li>
+    </ul>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Working of U.P.Z.A. &amp; L.R. Act, 1950</div>
+        <div class="flow-box highlight">&#128220; U.P.Z.A. &amp; L.R. Act, 1950 ENACTED</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box danger">
+                <strong>&#10060; BEFORE ACT (Pre-1950)</strong><br>
+                State &#8594; Zamindar &#8594; Tenant<br>
+                &#128148; Exploitation &amp; No Rights
+            </div>
+            <div class="flow-box success">
+                <strong>&#9989; AFTER ACT (Post-1950)</strong><br>
+                State &#8594; Bhumidhar/Asami (DIRECT)<br>
+                &#128154; Rights &amp; Security
+            </div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box purple">
+            <strong>&#128221; KEY SECTIONS</strong><br>
+            Sec 4: Vesting | Sec 6: Rights Cease | Sec 18: Bhumidhar<br>
+            Sec 27-30: Compensation | Common Lands &#8594; Gaon Sabha
+        </div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Kameshwar Singh v. State of Bihar (AIR 1952 SC 252)</span> &mdash; Upheld constitutional validity of Zamindari Abolition Acts as consonant with Directive Principles.</div>
+        <div class="case"><span class="case-name">2. Surya Pal Singh v. State of U.P. (AIR 1952 SC)</span> &mdash; Upheld compensation provisions; graded formula not violative of fundamental rights.</div>
+        <div class="case"><span class="case-name">3. Raja Surinder Bahadur Singh v. State of U.P. (AIR 1964)</span> &mdash; Once estate vests in State, intermediary loses all rights, title, and interest.</div>
+        <div class="case"><span class="case-name">4. State of U.P. v. Rana (1964)</span> &mdash; Interpretation of Act must favour the tiller; object is agrarian reform.</div>
+        <div class="case"><span class="case-name">5. Jilubhai Nanbhai Khachar v. State of Gujarat (AIR 1995 SC)</span> &mdash; Zamindari abolition laws protected under Article 31A; cannot be challenged.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The U.P. Zamindari Abolition and Land Reforms Act, 1950 stands as a <strong>monumental legislation</strong> in India's journey towards social justice and agrarian reform. It successfully dismantled the feudal Zamindari system that exploited millions of cultivators for over two centuries. While certain implementation gaps allowed evasion, the Act fulfilled the Constitutional mandate of <strong>Articles 38, 39(b) and 39(c)</strong> and transformed the agrarian landscape of Uttar Pradesh forever. It laid the foundation for the modern land revenue system now codified in the <strong>U.P. Revenue Code, 2006</strong>.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 2 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 2</span>
+    <h2 class="topic-title">Ejectment &mdash; Definition, Grounds &amp; Procedure</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is 'Ejectment'? What are the grounds of ejectment? Discuss the procedure of ejectment of a person without title from holding.
+        <span class="pyq-tag">2023 Q3</span><span class="pyq-tag">2022 Q6</span><span class="pyq-tag">2024 Q5</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>Ejectment refers to the <strong>legal process by which a person in unauthorized or illegal occupation of agricultural land is removed</strong> through the order of a competent revenue court. It is rooted in the principle that agricultural land must remain with persons having lawful right to cultivate it.</p>
+    <p>Under the <strong>U.P. Zamindari Abolition and Land Reforms Act, 1950 (Sections 209-211)</strong> and the <strong>U.P. Revenue Code, 2006 (Sections 65-67)</strong>, detailed provisions exist for ejectment of unauthorized occupants. This concept is linked with <strong>Article 300A</strong> (right to property) and principles of natural justice under <strong>Articles 14 and 21</strong>.</p>
+
+    <h3>&#128214; Meaning and Definition</h3>
+    <p><strong>Ejectment</strong> means the removal or dispossession of a person from land by order of a competent court. It is a legal remedy available to a Bhumidhar or Gaon Sabha against a person in unlawful possession. In simple words, it is the <strong>legal eviction of an unauthorized occupant</strong> from agricultural land through judicial process.</p>
+
+    <h3>&#9878; Grounds of Ejectment</h3>
+    <h4>A. Grounds for Ejectment of Asami (Section 210, U.P.Z.A. &amp; L.R. Act)</h4>
+    <p><strong>(1) Arrears of Rent</strong> &mdash; Failure to pay rent for continuous period.</p>
+    <p><strong>(2) Subletting</strong> &mdash; Subletting land without Bhumidhar's permission.</p>
+    <p><strong>(3) Non-Agricultural Use</strong> &mdash; Using agricultural land for industrial/commercial/residential purposes without permission.</p>
+    <p><strong>(4) Material Damage</strong> &mdash; Causing deterioration to land (destroying irrigation, cutting trees, damaging soil).</p>
+    <p><strong>(5) Denial of Landlord's Title</strong> &mdash; Based on principle of estoppel; tenant cannot deny landlord's title.</p>
+    <p><strong>(6) Breach of Tenancy Conditions</strong> &mdash; Any material breach of tenancy agreement.</p>
+
+    <h4>B. Ejectment of Person Without Title (Section 209 / Section 65, Revenue Code)</h4>
+    <p>A person occupying land <strong>without any legal title, right, or authority</strong> can be ejected through summary procedure. Applies to: Trespassers, Encroachers on Gaon Sabha land, persons with expired tenancy, persons who entered through fraud.</p>
+
+    <h3>&#128203; Procedure of Ejectment (Person Without Title)</h3>
+    <p><strong>Step 1: Filing of Application</strong> &mdash; Bhumidhar/Gaon Sabha files application before Assistant Collector (First Class) or SDO.</p>
+    <p><strong>Step 2: Issuance of Notice</strong> &mdash; Court issues notice to unauthorized occupant to show cause.</p>
+    <p><strong>Step 3: Hearing and Evidence</strong> &mdash; Both parties present their case and produce evidence.</p>
+    <p><strong>Step 4: Summary Inquiry</strong> &mdash; Court inquires whether applicant has valid title and respondent is without title.</p>
+    <p><strong>Step 5: Order of Ejectment</strong> &mdash; If satisfied, court passes ejectment order directing vacation within specified period.</p>
+    <p><strong>Step 6: Execution of Order</strong> &mdash; If person fails to vacate, order is executed through revenue authorities; force may be used with police assistance.</p>
+    <p><strong>Step 7: Restoration of Possession</strong> &mdash; Possession restored to rightful owner (Bhumidhar/Gaon Sabha).</p>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Ejectment Procedure</div>
+        <div class="flow-box danger">&#128683; Person Occupies Land WITHOUT TITLE</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128221; Step 1: Application Filed by Bhumidhar/Gaon Sabha before Asst. Collector/SDO</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128276; Step 2: Notice Issued to Unauthorized Occupant</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#9878;&#65039; Step 3: Hearing + Evidence from Both Parties</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box highlight">&#128269; Step 4: Summary Inquiry &mdash; Is occupation without title?</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box success">&#9989; YES &mdash; Order of Ejectment Passed (Step 5)</div>
+            <div class="flow-box danger">&#10060; NO &mdash; Application DISMISSED</div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128170; Step 6: Execution (Forcible removal if needed)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#127968; Step 7: Possession Restored to Bhumidhar/Gaon Sabha</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Ram Sarup v. Deputy Director of Consolidation (AIR 1972 All)</span> &mdash; Ejectment proceedings are quasi-judicial; principles of natural justice must be followed.</div>
+        <div class="case"><span class="case-name">2. Bhagwan Din v. State of U.P. (1975)</span> &mdash; Person without title has no right to occupy agricultural land; can be summarily ejected.</div>
+        <div class="case"><span class="case-name">3. Mange Ram v. Board of Revenue (1988)</span> &mdash; Onus of proving title lies on person in occupation when ejectment proceedings initiated.</div>
+        <div class="case"><span class="case-name">4. Gram Panchayat Hardoi v. Balli (2001)</span> &mdash; Gaon Sabha has power to initiate ejectment against encroachers on Gaon Sabha land.</div>
+        <div class="case"><span class="case-name">5. Ram Nath v. State of U.P. (2005)</span> &mdash; Adequate opportunity of hearing must be given before passing ejectment order.</div>
+        <div class="case"><span class="case-name">6. Shiv Prasad v. State of U.P. (2010)</span> &mdash; Long possession without title does not confer any right on unauthorized occupant.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Ejectment is a <strong>vital legal remedy</strong> protecting genuine landholders and Gaon Sabha against unauthorized occupation. The provisions under the U.P.Z.A. &amp; L.R. Act, 1950 and U.P. Revenue Code, 2006 provide a well-structured summary procedure while ensuring natural justice. The judiciary has upheld the importance of ejectment in maintaining sanctity of land records while emphasizing that orders must be passed only after adequate hearing, in consonance with <strong>Articles 14 and 21</strong> of the Constitution.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 3 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 3</span>
+    <h2 class="topic-title">Bhumidhar &mdash; Rights, Restrictions &amp; Extinguishment</h2>
+    <div class="question-box">
+        <strong>Q:</strong> Who is Bhumidhar? Discuss the rights and restrictions of Bhumidhar with Transferable Rights and Bhumidhar with Non-Transferable Rights. When is the interest of Bhumidhar extinguished?
+        <span class="pyq-tag">2023 Q2</span><span class="pyq-tag">2022 Q4</span><span class="pyq-tag">2024 Q2</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>The concept of "Bhumidhar" is the <strong>cornerstone of the land tenure system</strong> under the U.P. Zamindari Abolition and Land Reforms Act, 1950. "Bhumidhar" literally means <strong>"holder of land"</strong> (Bhumi = Land, Dhar = Holder). A Bhumidhar is the highest category of tenure holder and enjoys the most extensive rights over land.</p>
+    <p>The Act classifies Bhumidhars into: <strong>(i) Bhumidhar with Transferable Rights</strong> and <strong>(ii) Bhumidhar with Non-Transferable Rights</strong>. This is linked with <strong>Article 300A</strong> (right to property) and protective provisions under <strong>Articles 15(4) and 46</strong> regarding SC/ST land protection.</p>
+
+    <h3>&#127380; (A) Bhumidhar with Transferable Rights (Section 131)</h3>
+    <h4>Who Becomes Bhumidhar with Transferable Rights?</h4>
+    <ol>
+        <li>Every intermediary in personal cultivation of <strong>sir/khudkasht</strong> land on date of vesting</li>
+        <li>Occupancy tenant who paid ten times the land revenue as premium</li>
+        <li>Bhumidhar with non-transferable rights who pays prescribed amount to upgrade</li>
+        <li>Heir of a Bhumidhar with transferable rights who inherits the holding</li>
+    </ol>
+
+    <h4>Rights:</h4>
+    <ol>
+        <li><strong>Right to Use and Enjoy</strong> &mdash; Full right to cultivate and enjoy produce</li>
+        <li><strong>Right to Transfer</strong> &mdash; Can sell, mortgage, gift, lease, or exchange</li>
+        <li><strong>Right to Bequeath</strong> &mdash; Can make a will regarding the holding</li>
+        <li><strong>Right to Plant Trees</strong> &mdash; Can plant trees and enjoy produce</li>
+        <li><strong>Right to Make Improvements</strong> &mdash; Wells, embankments, etc.</li>
+        <li><strong>Right to Sub-let</strong> &mdash; Can lease land to another person</li>
+        <li><strong>Right to Excavate</strong> &mdash; Dig tanks, extract minerals (subject to mining laws)</li>
+        <li><strong>Right of Pre-emption</strong> &mdash; Right to pre-empt sale of adjacent land</li>
+    </ol>
+
+    <h4>Restrictions on Transfer (Section 152):</h4>
+    <p><strong>(1) No Transfer to Non-Agriculturist (Sec 154)</strong> &mdash; Cannot transfer to non-agriculturist unless land is for non-agricultural use with permission.</p>
+    <p><strong>(2) Ceiling Limit</strong> &mdash; Cannot exceed 12.5 acres irrigated land; transfer causing excess is void.</p>
+    <p><strong>(3) No Fragmentation Below 1/3 Acre</strong> &mdash; Cannot transfer plot less than 1/3 standard acre.</p>
+    <p><strong>(4) SC/ST Restrictions (Section 157-A)</strong> &mdash; SC/ST Bhumidhar cannot transfer to non-SC/ST without DM permission.</p>
+    <p><strong>(5) Land Use Restriction</strong> &mdash; Cannot transfer agricultural land for non-agricultural use without conversion.</p>
+    <p><strong>(6) Pre-emption (Section 174)</strong> &mdash; Co-tenure holders and adjacent landholders have preferential purchase right.</p>
+
+    <h3>&#128274; (B) Bhumidhar with Non-Transferable Rights (Section 131-A)</h3>
+    <h4>Who Becomes Bhumidhar with Non-Transferable Rights?</h4>
+    <ol>
+        <li>Tenants who did not pay premium for transferable rights</li>
+        <li>Persons allotted land by Gaon Sabha</li>
+        <li>Persons acquiring Bhumidhari through land reform without premium</li>
+        <li>Certain Asamis elevated to Bhumidhar status</li>
+    </ol>
+
+    <h4>Rights:</h4>
+    <ol>
+        <li>Right to Cultivate personally</li>
+        <li>Right of Inheritance (passes to legal heirs)</li>
+        <li>Right to Make Improvements</li>
+        <li>Right to Plant Trees</li>
+        <li>Right to Hold Permanently (cannot be ejected except on specific grounds)</li>
+    </ol>
+
+    <h4>Liabilities:</h4>
+    <ul>
+        <li>Must pay land revenue to State</li>
+        <li>Cannot transfer by sale, mortgage, gift, or lease</li>
+        <li>Must use land only for agricultural purposes</li>
+        <li>Cannot sublet the land</li>
+    </ul>
+
+    <h3>&#128683; Extinguishment of Interest (Sections 169-171)</h3>
+    <ol>
+        <li><strong>Abandonment</strong> &mdash; Voluntary abandonment of land</li>
+        <li><strong>Surrender</strong> &mdash; Formal surrender to Gaon Sabha</li>
+        <li><strong>Death Without Heirs</strong> &mdash; No legal heirs exist</li>
+        <li><strong>Ejectment</strong> &mdash; By order of competent court</li>
+        <li><strong>Acquisition</strong> &mdash; Compulsory acquisition by State</li>
+        <li><strong>Conversion of Land Use</strong> &mdash; Failure to comply with conditions</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Classification of Bhumidhars</div>
+        <div class="flow-box highlight">&#128101; TENURE HOLDERS under U.P.Z.A. &amp; L.R. Act, 1950</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box success">
+                <strong>&#127380; BHUMIDHAR (Transferable)</strong><br>
+                &#9989; Sale &#9989; Mortgage &#9989; Gift<br>
+                &#9989; Lease &#9989; Will<br>
+                <em>Restrictions: Ceiling, SC/ST Bar, Pre-emption</em>
+            </div>
+            <div class="flow-box danger">
+                <strong>&#128274; BHUMIDHAR (Non-Transferable)</strong><br>
+                &#10060; No Sale &#10060; No Mortgage &#10060; No Gift<br>
+                &#9989; Cultivate &#9989; Inherit &#9989; Improve<br>
+                <em>Extinguished by: Abandonment, Surrender, Death w/o heirs</em>
+            </div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box purple">&#128100; ASAMI (Tenant) &mdash; Limited Rights | Pays Rent to Bhumidhar</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128176; Pay Premium &#10145;&#65039; Non-Transferable becomes Transferable</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Smt. Genda Devi v. DDC Varanasi (2003)</span> &mdash; Bhumidhar with non-transferable rights cannot alienate by sale; any such sale is null and void.</div>
+        <div class="case"><span class="case-name">2. Jagdish v. Board of Revenue (1985)</span> &mdash; Restriction on SC/ST land transfer under Sec 157-A is constitutional protection; must be strictly enforced.</div>
+        <div class="case"><span class="case-name">3. Ram Adhar v. State of U.P. (1975)</span> &mdash; Classification into transferable and non-transferable is reasonable; does not violate Article 14.</div>
+        <div class="case"><span class="case-name">4. Badri Prasad v. Dy. Director of Consolidation (1978 SC)</span> &mdash; Long continuous possession can ripen into Bhumidhari rights.</div>
+        <div class="case"><span class="case-name">5. Babu Ram v. State of U.P. (2010)</span> &mdash; Transfer restrictions under Sec 152-157A must be strictly construed; violation makes transfer void ab initio.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The dual classification of Bhumidhars represents a <strong>well-thought-out legislative scheme</strong> serving twin objectives of providing security of tenure while ensuring agricultural land is not freely alienated. The SC/ST land protection under <strong>Section 157-A</strong> reflects Constitutional commitment to social justice under <strong>Articles 14, 15(4), 38, and 46</strong>. The U.P. Revenue Code, 2006 has retained these provisions, reaffirming their continuing relevance.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 4 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 4</span>
+    <h2 class="topic-title">Mutation &mdash; Procedure, Evidentiary Value &amp; Consequences</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is Mutation? Discuss the procedure for mutation, its evidentiary value, and consequences of failure to report mutation.
+        <span class="pyq-tag">2023 Q6</span><span class="pyq-tag">2024 Q3</span><span class="pyq-tag">2022 Q10c</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>Mutation (also called <strong>"Dakhil-Kharij"</strong> or <strong>"Namanantaran"</strong>) is the process of substituting the name of the new owner in revenue records after a transfer of land. <strong>Mutation does not create or extinguish any title</strong>; it merely updates records to reflect the current factual position.</p>
+    <p>Provisions are in <strong>Sections 34-37 of U.P. Revenue Code, 2006</strong>. Linked with <strong>Indian Evidence Act, 1872 (Section 35)</strong> [now <strong>BSA 2023, Section 32</strong>] and the Registration Act, 1908.</p>
+
+    <h3>&#128214; Meaning</h3>
+    <p><strong>Mutation</strong> means recording a change in ownership or possession in revenue records (Khatauni). Whenever land changes hands &mdash; by sale, inheritance, gift, partition, exchange, or court decree &mdash; the records must be updated.</p>
+    <p><em><strong>Important Rule:</strong> Mutation does NOT confer title. It is merely an administrative entry for collecting land revenue from the correct person.</em></p>
+
+    <h3>&#128203; When is Mutation Required?</h3>
+    <ol>
+        <li><strong>Sale</strong> &mdash; Bhumidhar sells holding</li>
+        <li><strong>Succession/Inheritance</strong> &mdash; Holder dies, land passes to heirs</li>
+        <li><strong>Gift (Hiba)</strong> &mdash; Transfer by way of gift</li>
+        <li><strong>Exchange</strong> &mdash; Two persons exchange holdings</li>
+        <li><strong>Partition</strong> &mdash; Joint holding partitioned among co-sharers</li>
+        <li><strong>Court Decree</strong> &mdash; Decree affecting land rights</li>
+        <li><strong>Lease</strong> &mdash; Land given on lease</li>
+        <li><strong>Acquisition</strong> &mdash; Land acquired by State</li>
+    </ol>
+
+    <h3>&#9878; Procedure for Mutation (Sections 34-37, U.P. Revenue Code)</h3>
+    <p><strong>Step 1: Report of Transfer</strong> &mdash; Transferor/transferee report to <strong>Lekhpal</strong> within <strong>3 months</strong>.</p>
+    <p><strong>Step 2: Entry by Lekhpal</strong> &mdash; Lekhpal makes preliminary entry and forwards to <strong>Tehsildar</strong>.</p>
+    <p><strong>Step 3: Notice to Interested Parties</strong> &mdash; Tehsildar issues notice inviting objections (30 days).</p>
+    <p><strong>Step 4: Inquiry by Tehsildar</strong> &mdash; Examines documents, records, statements, objections.</p>
+    <p><strong>Step 5: Order of Mutation</strong> &mdash; If satisfied, approves mutation; if objections valid, rejects.</p>
+    <p><strong>Step 6: Entry in Revenue Records</strong> &mdash; Lekhpal updates <strong>Khatauni</strong>.</p>
+    <p><strong>Step 7: Appeal</strong> &mdash; Aggrieved person can appeal to <strong>SDO</strong> within 30 days.</p>
+
+    <h3>&#128200; Evidentiary Value of Mutation</h3>
+    <ol>
+        <li><strong>Does NOT confer title</strong> &mdash; Merely administrative entry [<em>Baldev Singh v. State of Punjab, AIR 2003 SC</em>]</li>
+        <li><strong>Presumption under Section 35, Evidence Act</strong> &mdash; Revenue entries have rebuttable presumption of correctness</li>
+        <li><strong>Corroborative Evidence</strong> &mdash; Can support claim of title but cannot be sole basis</li>
+        <li><strong>Revenue Purpose Only</strong> &mdash; Primary purpose is fiscal identification</li>
+        <li><strong>Not Conclusive Proof</strong> &mdash; Can be challenged by contrary evidence</li>
+    </ol>
+
+    <h3>&#9888;&#65039; Consequences of Failure to Report</h3>
+    <p><strong>(1) Penalty/Fine</strong> &mdash; Section 37 allows imposition of fine on defaulter.</p>
+    <p><strong>(2) Difficulty in Proving Title</strong> &mdash; Creates difficulty before revenue courts.</p>
+    <p><strong>(3) Revenue Recovery Issues</strong> &mdash; Demand continues against previous holder.</p>
+    <p><strong>(4) Obstacle in Future Transactions</strong> &mdash; Further transfers, loans, benefits become difficult.</p>
+    <p><strong>(5) Litigation Risk</strong> &mdash; Increases risk of adverse claims and disputes.</p>
+    <p><strong>(6) Loss of Government Benefits</strong> &mdash; PM Kisan, crop insurance require updated records.</p>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Mutation Procedure</div>
+        <div class="flow-box highlight">&#128257; TRANSFER OF LAND OCCURS (Sale/Inheritance/Gift/Partition)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128221; Step 1: Report to LEKHPAL (Within 3 months)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128196; Step 2: Lekhpal makes entry &amp; forwards to TEHSILDAR</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128276; Step 3: NOTICE to interested parties (Objections &mdash; 30 days)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128269; Step 4: INQUIRY by Tehsildar (Documents + Evidence)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box success">&#9989; APPROVED &mdash; Mutation Ordered</div>
+            <div class="flow-box danger">&#10060; REJECTED &mdash; Objections Sustained</div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#128203; Entry in KHATAUNI (Revenue Records Updated)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box purple">&#9878;&#65039; APPEAL &#10145;&#65039; SDO (within 30 days)</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Baldev Singh v. State of Punjab (AIR 2003 SC)</span> &mdash; Mutation entries do not confer title; merely fiscal entries for revenue collection.</div>
+        <div class="case"><span class="case-name">2. Suraj Lamp &amp; Industries v. State of Haryana (2012 SC)</span> &mdash; Importance of proper mutation and registration for valid transfer.</div>
+        <div class="case"><span class="case-name">3. Smt. Sawarni v. Inder Kaur (AIR 1996 SC)</span> &mdash; Revenue entries relevant but not conclusive proof of title.</div>
+        <div class="case"><span class="case-name">4. Municipal Board v. State of U.P. (1985)</span> &mdash; Mutation is ministerial; revenue officer cannot decide title questions.</div>
+        <div class="case"><span class="case-name">5. Gurnam Singh v. Lehna Singh (2019 SC)</span> &mdash; Mutation does not create title; only a fiscal document.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Mutation is an <strong>indispensable administrative process</strong> ensuring accurate revenue records. While it does not confer or extinguish title, it facilitates revenue collection, prevents fraud, provides corroborative evidence, and enables access to government benefits. The golden rule: <strong>"Mutation follows title; title does not follow mutation."</strong> This principle, established by the Supreme Court, is the cornerstone of understanding mutation's evidentiary value.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 5 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 5</span>
+    <h2 class="topic-title">Land Management Committee &mdash; Constitution, Powers &amp; Functions</h2>
+    <div class="question-box">
+        <strong>Q:</strong> How is the Land Management Committee constituted? Discuss the powers and functions of the Land Management Committee.
+        <span class="pyq-tag">2023 Q7</span><span class="pyq-tag">2024 Q6</span><span class="pyq-tag">2022 Q10d</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>The <strong>Land Management Committee (Bhumi Prabandh Samiti)</strong> is created under the U.P. Zamindari Abolition and Land Reforms Act, 1950 (Sections 117-125) and continued under the U.P. Revenue Code, 2006. After Zamindari abolition, vast common lands were vested in Gaon Sabha. This Committee acts as the <strong>executive arm of the Gaon Sabha</strong> for managing land resources.</p>
+    <p>Linked with the <strong>73rd Constitutional Amendment Act, 1992</strong> (Panchayati Raj), <strong>Article 243G</strong>, and democratic decentralization goals.</p>
+
+    <h3>&#127963;&#65039; Constitution of the Committee</h3>
+    <p><strong>(1) Composition:</strong></p>
+    <ul>
+        <li><strong>Pradhan (Village Head)</strong> &mdash; Ex-officio Chairman</li>
+        <li><strong>Up-Pradhan</strong> &mdash; Ex-officio Vice-Chairman</li>
+        <li>All <strong>Gram Panchayat members</strong> &mdash; Ex-officio members</li>
+        <li>Co-opted representatives of landless persons, SC/ST, and women</li>
+    </ul>
+    <p><strong>(2) Reservation:</strong> SC/ST in proportion to population; Women (at least 1/3); Backward classes.</p>
+    <p><strong>(3) Term:</strong> Coincides with Gram Panchayat &mdash; <strong>5 years</strong>.</p>
+    <p><strong>(4) Quorum:</strong> One-third of total members.</p>
+    <p><strong>(5) Meetings:</strong> At least <strong>once every month</strong>; special meetings by Chairman or 1/3 members' request.</p>
+
+    <h3>&#9878; Powers and Functions</h3>
+    <h4>A. Land Management Functions:</h4>
+    <ol>
+        <li><strong>Management of Gaon Sabha Land</strong> &mdash; Waste lands, forests, ponds, grazing grounds</li>
+        <li><strong>Prevention of Encroachment</strong> &mdash; Remove unauthorized encroachments</li>
+        <li><strong>Allotment of Land</strong> &mdash; To landless persons, especially SC/ST</li>
+        <li><strong>Lease of Common Land</strong> &mdash; For agricultural/non-agricultural purposes</li>
+        <li><strong>Maintenance of Common Resources</strong> &mdash; Ponds, wells, grazing grounds</li>
+    </ol>
+    <h4>B. Revenue Functions:</h4>
+    <ol start="6">
+        <li><strong>Collection of Rent/Revenue</strong> &mdash; From Asamis and users of Gaon Sabha land</li>
+        <li><strong>Maintenance of Land Records</strong> &mdash; Records relating to Gaon Sabha land</li>
+    </ol>
+    <h4>C. Development Functions:</h4>
+    <ol start="8">
+        <li><strong>Village Development</strong> &mdash; Waste land development, afforestation, land improvement</li>
+        <li><strong>Plantation and Forestry</strong> &mdash; Tree planting on Gaon Sabha land</li>
+        <li><strong>Income Generation</strong> &mdash; Generate income for village development</li>
+    </ol>
+    <h4>D. Protective Functions:</h4>
+    <ol start="11">
+        <li><strong>Protection of SC/ST Interests</strong> &mdash; Ensure allotted land not encroached</li>
+        <li><strong>Ejectment Proceedings</strong> &mdash; Initiate against unauthorized occupants</li>
+        <li><strong>Reporting to Gram Sabha</strong> &mdash; Regular reporting and approval for major decisions</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Land Management Committee Structure</div>
+        <div class="flow-box">&#128101; GRAM SABHA (All adult voters of village)</div>
+        <div class="flow-arrow">&#11015;&#65039; Elects</div>
+        <div class="flow-box">&#127963;&#65039; GRAM PANCHAYAT (Elected body &mdash; 5 years)</div>
+        <div class="flow-arrow">&#11015;&#65039; Forms</div>
+        <div class="flow-box highlight">
+            &#128203; LAND MANAGEMENT COMMITTEE (Bhumi Prabandh Samiti)<br>
+            Chairman: Pradhan | Vice-Chairman: Up-Pradhan<br>
+            Members: All Panchayat Members + SC/ST/Women
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-grid-3">
+            <div class="flow-box success">&#127966;&#65039; LAND<br>Manage, Allot, Protect, Lease</div>
+            <div class="flow-box">&#128176; REVENUE<br>Collect, Records, Rent</div>
+            <div class="flow-box purple">&#127793; DEVELOPMENT<br>Afforestation, Improvement, Income</div>
+        </div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Jagpal Singh v. State of Punjab (2011 SC)</span> &mdash; Directed removal of encroachments from Gram Sabha land; emphasized role of Land Management Committees.</div>
+        <div class="case"><span class="case-name">2. Hinch Lal Tiwari v. Kamala Devi (2001 SC)</span> &mdash; Ponds, grazing grounds vital for community; must be protected from encroachment.</div>
+        <div class="case"><span class="case-name">3. Gram Panchayat v. State of U.P. (2003 All)</span> &mdash; Upheld power of LMC to allot land to landless SC/ST persons.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The Land Management Committee is a <strong>vital institution in decentralized land governance</strong>. It acts as custodian of common village resources, ensuring equitable distribution and proper management. Connected with the <strong>Panchayati Raj system (73rd Amendment)</strong> and <strong>DPSP Article 39(b)</strong>, it serves as an instrument of social justice at the grassroots level. Its effectiveness depends on active participation and political will of the Pradhan.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 6 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 6</span>
+    <h2 class="topic-title">Gram Sabha &mdash; Constitution, Functions &amp; Properties Vested</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is Gram Sabha? Discuss the constitution and functions of Gram Sabha. Also mention properties vested in Gram Panchayat.
+        <span class="pyq-tag">2023 Q1</span><span class="pyq-tag">2024 Q9</span><span class="pyq-tag">2022 Q3</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>The <strong>Gram Sabha</strong> is the foundation of democratic decentralization and Panchayati Raj. It is the primary body of village self-governance representing collective will at grassroots level. In land laws, Gram Sabha is the <strong>custodian of all common village lands</strong> vested after Zamindari abolition.</p>
+    <p>Provisions in <strong>U.P. Panchayat Raj Act, 1947</strong>, <strong>U.P.Z.A. &amp; L.R. Act, 1950</strong>, and <strong>U.P. Revenue Code, 2006</strong>. The <strong>73rd Constitutional Amendment (Articles 243-243O)</strong> gave constitutional recognition to Panchayati Raj.</p>
+
+    <h3>&#127963;&#65039; Definition and Constitution</h3>
+    <p><strong>Definition (Section 3, U.P. Panchayat Raj Act):</strong> Body consisting of all persons whose names are in the <strong>electoral roll</strong> of the village/group of villages within a Gram Panchayat area. Every adult registered voter is automatically a member.</p>
+    <p><strong>Constitution:</strong></p>
+    <ul>
+        <li>Constituted for every Gram Panchayat area</li>
+        <li>No nomination or election &mdash; membership by virtue of being a voter</li>
+        <li><strong>Pradhan</strong> presides over meetings; <strong>Up-Pradhan</strong> in absence</li>
+        <li>Must meet at least <strong>twice a year</strong></li>
+        <li><strong>Quorum:</strong> 1/5th of total members (1/3 must be women)</li>
+        <li>Decisions by majority vote</li>
+    </ul>
+
+    <h3>&#9878; Powers and Functions</h3>
+    <h4>A. General Functions (U.P. Panchayat Raj Act):</h4>
+    <ol>
+        <li>Approves annual budget of Gram Panchayat</li>
+        <li>Reviews annual accounts and audit reports</li>
+        <li>Identifies beneficiaries for government schemes (BPL, housing)</li>
+        <li>Approves village development plans</li>
+        <li>Monitors Gram Panchayat functioning</li>
+    </ol>
+    <h4>B. Land-Related Functions:</h4>
+    <ol start="6">
+        <li><strong>Custodian of Common Lands</strong> &mdash; All vested lands held for village benefit</li>
+        <li><strong>Allotment</strong> &mdash; To landless, particularly SC/ST, for house sites/cultivation</li>
+        <li><strong>Prevention of Encroachment</strong> &mdash; Action against encroachers</li>
+        <li><strong>Management of Resources</strong> &mdash; Ponds, forests, grazing grounds</li>
+        <li><strong>Leasing</strong> &mdash; For agricultural/non-agricultural purposes</li>
+        <li><strong>Ejectment</strong> &mdash; Initiate proceedings against trespassers</li>
+    </ol>
+    <h4>C. Revenue Functions:</h4>
+    <ol start="12">
+        <li>Collection of local taxes, fees, rent</li>
+        <li>Assists in maintenance of village land records</li>
+    </ol>
+
+    <h3>&#127968; Properties Vested in Gaon Sabha (Section 117, U.P.Z.A. &amp; L.R. Act)</h3>
+    <table>
+        <tr><th>S.No.</th><th>Property</th><th>Description</th></tr>
+        <tr><td>1</td><td>Waste Lands (Banjar)</td><td>Uncultivated and unused lands</td></tr>
+        <tr><td>2</td><td>Forest Land</td><td>Village forests and grove lands</td></tr>
+        <tr><td>3</td><td>Grazing Grounds (Charagah)</td><td>For village cattle grazing</td></tr>
+        <tr><td>4</td><td>Ponds/Water Bodies (Talab)</td><td>Tanks, ponds, fisheries</td></tr>
+        <tr><td>5</td><td>Pathways and Roads</td><td>Village pathways, internal roads</td></tr>
+        <tr><td>6</td><td>Cremation/Burial Grounds</td><td>Shamshan &mdash; for last rites</td></tr>
+        <tr><td>7</td><td>Abadi Land</td><td>Village habitation land</td></tr>
+        <tr><td>8</td><td>Trees</td><td>Standing on Gaon Sabha land</td></tr>
+        <tr><td>9</td><td>Wells/Irrigation Sources</td><td>Common wells and channels</td></tr>
+        <tr><td>10</td><td>Other Common Property</td><td>Not assigned to any individual</td></tr>
+    </table>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Gram Sabha and Land Management</div>
+        <div class="flow-box">&#128101; GRAM SABHA (All registered voters | Meets 2x/year | Quorum: 1/5th)</div>
+        <div class="flow-arrow">&#11015;&#65039; Elects</div>
+        <div class="flow-box">&#127963;&#65039; GRAM PANCHAYAT (Pradhan + Elected Members | Term: 5 Years)</div>
+        <div class="flow-arrow">&#11015;&#65039; Controls</div>
+        <div class="flow-box highlight">
+            &#127966;&#65039; PROPERTIES VESTED IN GAON SABHA<br>
+            Waste Lands &#8226; Forests &#8226; Ponds &#8226; Grazing Land &#8226; Pathways &#8226; Trees &#8226; Shamshan &#8226; Wells &#8226; Abadi
+        </div>
+        <div class="flow-arrow">&#11015;&#65039; Managed by</div>
+        <div class="flow-box success">&#128203; LAND MANAGEMENT COMMITTEE (Bhumi Prabandh Samiti)<br>Functions: Allot, Protect, Lease, Develop</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Jagpal Singh v. State of Punjab (2011 SC)</span> &mdash; Gram Sabha lands are inalienable; must be freed from all illegal encroachments.</div>
+        <div class="case"><span class="case-name">2. Hinch Lal Tiwari v. Kamala Devi (2001 SC)</span> &mdash; Village common lands belong to community; any encroachment is illegal.</div>
+        <div class="case"><span class="case-name">3. State of Rajasthan v. Harphool Singh (2000 SC)</span> &mdash; Gram Sabha land cannot be alienated; Panchayat has duty to protect.</div>
+        <div class="case"><span class="case-name">4. Nagar Raj v. State of A.P. (2008 SC)</span> &mdash; Gram Sabha has power to safeguard community resources.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The Gram Sabha is the <strong>most fundamental democratic institution</strong> at the village level. As custodian of common lands, it plays a vital role in agrarian reform, land allotment to weaker sections, and prevention of encroachments. The <strong>73rd Amendment</strong> strengthened it with constitutional recognition. Despite challenges of elite capture and irregular meetings, the Gram Sabha remains the cornerstone of rural democracy and land reform in Uttar Pradesh.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 7 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 7</span>
+    <h2 class="topic-title">Revenue Board &mdash; Constitution, Jurisdiction &amp; Powers</h2>
+    <div class="question-box">
+        <strong>Q:</strong> How is the Revenue Board constituted? Discuss the jurisdiction, powers and functions of the Revenue Board.
+        <span class="pyq-tag">2023 Q9</span><span class="pyq-tag">2022 Q7</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>The <strong>Revenue Board</strong> (Board of Revenue / Rajasva Parishad) is the <strong>highest revenue court</strong> in Uttar Pradesh. It exercises both original and appellate jurisdiction in revenue matters. Originally established under U.P. Land Revenue Act, 1901, it continues under the <strong>U.P. Revenue Code, 2006</strong>.</p>
+    <p>Situated at <strong>Lucknow</strong> and <strong>Allahabad (Prayagraj)</strong>, its decisions are binding on all subordinate revenue courts. Comparable to a <strong>High Court in revenue matters</strong> &mdash; decisions challengeable only under <strong>Articles 226/227</strong>.</p>
+
+    <h3>&#127963;&#65039; Constitution</h3>
+    <p><strong>(1) Composition:</strong></p>
+    <ul>
+        <li><strong>Chairman</strong> &mdash; Senior officer, appointed by State Government</li>
+        <li><strong>Members</strong> &mdash; Usually 3-5, appointed by <strong>Governor of U.P.</strong></li>
+    </ul>
+    <p><strong>(2) Qualifications:</strong> Usually IAS officers or U.P. PCS (Judicial) with revenue experience.</p>
+    <p><strong>(3) Sitting:</strong></p>
+    <ul>
+        <li>Single Member Bench or Division Bench (two Members)</li>
+        <li>Full Bench (three+ Members) for important cases</li>
+        <li>Principal seat: <strong>Lucknow</strong>; Bench at <strong>Allahabad</strong></li>
+    </ul>
+
+    <h3>&#9878; Jurisdiction and Powers</h3>
+    <h4>A. Appellate Jurisdiction:</h4>
+    <ol>
+        <li>Highest appellate court &mdash; hears appeals against Commissioner, Additional Commissioner, Collector</li>
+        <li>Second appeals in certain revenue cases</li>
+        <li>Appeals in land settlement matters</li>
+    </ol>
+    <h4>B. Revisional Jurisdiction:</h4>
+    <ol start="4">
+        <li><strong>Suo Motu Revision</strong> &mdash; Can call for records and revise if error of law/jurisdiction</li>
+        <li><strong>Revision on Application</strong> &mdash; Where no appeal lies</li>
+    </ol>
+    <h4>C. Original Jurisdiction:</h4>
+    <ol start="6">
+        <li><strong>Reference</strong> &mdash; Decides legal questions referred by subordinate courts</li>
+        <li><strong>Transfer of Cases</strong> &mdash; From one revenue court to another</li>
+    </ol>
+    <h4>D. Supervisory Powers:</h4>
+    <ol start="8">
+        <li>General superintendence over all revenue courts</li>
+        <li>Inspection of subordinate courts</li>
+        <li>Issue of circulars and practice directions</li>
+        <li>Training supervision of revenue officers</li>
+    </ol>
+    <h4>E. Administrative Functions:</h4>
+    <ol start="12">
+        <li>Settlement operations oversight</li>
+        <li>Land records supervision across State</li>
+        <li>Statistical data collection on land revenue</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Revenue Court Hierarchy</div>
+        <div class="flow-box purple">&#9878;&#65039; HIGH COURT (Article 226/227 &mdash; Writ Jurisdiction)</div>
+        <div class="flow-arrow">&#11014;&#65039;</div>
+        <div class="flow-box highlight">
+            &#127963;&#65039; BOARD OF REVENUE (Highest Revenue Court)<br>
+            Appellate + Revisional + Supervisory Powers<br>
+            Seat: Lucknow + Allahabad
+        </div>
+        <div class="flow-arrow">&#11014;&#65039;</div>
+        <div class="flow-box">&#128100; COMMISSIONER (Divisional Level)</div>
+        <div class="flow-arrow">&#11014;&#65039;</div>
+        <div class="flow-box">&#128188; ADDITIONAL COMMISSIONER / COLLECTOR (District Level)</div>
+        <div class="flow-arrow">&#11014;&#65039;</div>
+        <div class="flow-box">&#128203; SUB-DIVISIONAL OFFICER (SDO)</div>
+        <div class="flow-arrow">&#11014;&#65039;</div>
+        <div class="flow-box success">&#128221; ASSISTANT COLLECTOR / TEHSILDAR (Tehsil Level &mdash; First Court)</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Ram Nath v. Board of Revenue (1975 All)</span> &mdash; Board exercises quasi-judicial functions; must follow natural justice.</div>
+        <div class="case"><span class="case-name">2. Board of Revenue v. Mahant Ram Das (1968 SC)</span> &mdash; Revisional powers to be exercised sparingly; only for patent errors of law/jurisdiction.</div>
+        <div class="case"><span class="case-name">3. State of U.P. v. Mohammad Nooh (AIR 1958 SC)</span> &mdash; Revenue courts including Board are courts within Contempt of Courts Act.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The Board of Revenue is the <strong>apex revenue judicial authority</strong> ensuring uniformity, fairness, and correctness in revenue court decisions. The U.P. Revenue Code, 2006 has strengthened its functions, making it final arbiter in revenue matters (subject to High Court writ jurisdiction). Its role in supervising land records, settlement operations, and training makes it central to the land administration system. Reducing pendency through procedural reforms and digitization remains a priority.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 8 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 8</span>
+    <h2 class="topic-title">Land Revenue &mdash; Definition, Recovery &amp; Realization of Arrears</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is Land Revenue? Discuss in detail the recovery process of land revenue and the procedure regarding realization of arrears under U.P. Land Revenue Act.
+        <span class="pyq-tag">2023 Q4</span><span class="pyq-tag">2023 Q8</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p><strong>Land Revenue</strong> is one of the oldest sources of State revenue. It refers to the tax imposed by the State on agricultural land held by cultivators. Governed by the <strong>U.P. Land Revenue Act, 1901</strong> and now the <strong>U.P. Revenue Code, 2006</strong>, it is the consideration paid by the tenure holder to the State for use of agricultural land.</p>
+    <p>Linked with <strong>Article 265</strong> (no tax without authority of law) and Revenue Recovery Act principles.</p>
+
+    <h3>&#128214; Definition and Nature</h3>
+    <p><strong>Land Revenue</strong> means revenue assessed on land under the U.P. Revenue Code. It is the <strong>annual tax paid by the landholder (Bhumidhar/Asami) to the State</strong> for the right to hold and use agricultural land.</p>
+    <p><strong>Nature:</strong></p>
+    <ul>
+        <li>NOT a tax on income but a <strong>charge on land</strong></li>
+        <li>A <strong>first charge</strong> on the holding &mdash; priority over all other debts</li>
+        <li>Payable <strong>annually</strong> in prescribed installments</li>
+        <li>Rate determined at time of <strong>settlement</strong></li>
+        <li>Non-payment treated as <strong>arrear</strong> recoverable through coercive means</li>
+    </ul>
+
+    <h3>&#128176; Recovery Process (Sections 279-289, U.P. Revenue Code, 2006)</h3>
+    <p><strong>Step 1: Issue of Demand Notice</strong> &mdash; Tehsildar/Collector issues written notice specifying amount, period, and payment date.</p>
+    <p><strong>Step 2: Service of Notice</strong> &mdash; Served personally or through Lekhpal; if not possible, affixed at residence or on land.</p>
+    <p><strong>Step 3: Waiting Period</strong> &mdash; Defaulter given <strong>15-30 days</strong> to pay.</p>
+    <p><strong>Step 4: Certificate of Arrears</strong> &mdash; If unpaid, Tehsildar issues certificate declaring amount as recoverable arrear.</p>
+    <p><strong>Step 5: Coercive Recovery (Progressive Measures):</strong></p>
+    <ul>
+        <li><strong>(a) Attachment &amp; Sale of Movable Property</strong> &mdash; Cattle, crops, household goods, implements</li>
+        <li><strong>(b) Attachment of Holding</strong> &mdash; Land attached; produce applied towards arrears</li>
+        <li><strong>(c) Arrest &amp; Detention</strong> &mdash; Defaulter arrested (rarely used in practice)</li>
+        <li><strong>(d) Sale of Holding</strong> &mdash; Last resort &mdash; public auction to recover arrears</li>
+    </ul>
+    <p><strong>Step 6: Application of Sale Proceeds</strong> &mdash; Arrears first, then costs, then balance returned to defaulter.</p>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Recovery of Land Revenue Arrears</div>
+        <div class="flow-box">&#128176; LAND REVENUE BECOMES DUE (Annual Payment)</div>
+        <div class="flow-arrow">&#11015;&#65039; DEFAULT</div>
+        <div class="flow-box">&#128221; Step 1: DEMAND NOTICE by Tehsildar/Collector</div>
+        <div class="flow-arrow">&#11015;&#65039; Non-payment</div>
+        <div class="flow-box">&#9200; Steps 2-3: SERVICE + WAITING PERIOD (15-30 days)</div>
+        <div class="flow-arrow">&#11015;&#65039; Still unpaid</div>
+        <div class="flow-box highlight">&#128203; Step 4: CERTIFICATE OF ARREARS Issued</div>
+        <div class="flow-arrow">&#11015;&#65039; COERCIVE MEASURES</div>
+        <div class="flow-grid-3">
+            <div class="flow-box danger">&#128004; Attach &amp; Sell Movable Property</div>
+            <div class="flow-box danger">&#127966;&#65039; Attach Holding (Land)</div>
+            <div class="flow-box danger">&#128110; Arrest &amp; Detain Defaulter</div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039; Last Resort</div>
+        <div class="flow-box danger">&#128680; SALE OF HOLDING (Public Auction)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#128176; APPLICATION: Arrears &#8594; Costs &#8594; Balance to Owner</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Nawab of Rampur v. State of U.P. (1965 All)</span> &mdash; Land revenue is sovereign right of State; recovery cannot be defeated by private claims.</div>
+        <div class="case"><span class="case-name">2. Collector of Bareilly v. Lakhmi Narain (1967)</span> &mdash; Certificate of arrears is conclusive; quantum cannot be challenged in execution.</div>
+        <div class="case"><span class="case-name">3. State of U.P. v. Ram Nath (1972)</span> &mdash; Due process and notice required before coercive measures.</div>
+        <div class="case"><span class="case-name">4. Suresh Chand v. Collector, Agra (1988)</span> &mdash; Sale of holding must be conducted fairly with proper notice and publicity.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Land revenue is the <strong>bedrock of the State's fiscal system</strong> for agriculture. The U.P. Revenue Code provides a comprehensive, graduated mechanism for recovery &mdash; from simple demand notice to coercive measures. The principle of <strong>progressiveness</strong> (less severe to more severe) ensures the defaulter has adequate opportunity to pay before extreme measures. The law also provides safeguards of notice, hearing, and judicial review to prevent arbitrary recovery.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 9 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 9</span>
+    <h2 class="topic-title">U.P. Revenue Code, 2006 &mdash; Objects &amp; Success</h2>
+    <div class="question-box">
+        <strong>Q:</strong> Discuss the objects of U.P. Revenue Code, 2006. Whether the Code has succeeded in its objects?
+        <span class="pyq-tag">2024 Q1</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>The <strong>U.P. Revenue Code, 2006</strong> (U.P. Act No. 22 of 2006) came into effect on <strong>28th June 2006</strong>. It is a comprehensive <strong>consolidation and modernization</strong> of fragmented revenue laws. Before this Code, land matters were governed by multiple legislations including U.P. Land Revenue Act, 1901, U.P.Z.A. &amp; L.R. Act, 1950, and numerous others, causing confusion and inefficiency.</p>
+    <p>The Code is one of the most ambitious legislative reforms in land governance in India.</p>
+
+    <h3>&#127919; Objects of the Code</h3>
+    <p><strong>(1) Consolidation of Revenue Laws</strong> &mdash; Replace over a dozen separate Acts into one comprehensive code.</p>
+    <p><strong>(2) Simplification of Procedures</strong> &mdash; Simplify complex procedures for land records, mutation, settlement, and dispute resolution.</p>
+    <p><strong>(3) Modernization of Land Records</strong> &mdash; Introduce <strong>computerization and digitization</strong> (Khatauni, Khasra, village maps) for accessibility and transparency.</p>
+    <p><strong>(4) Speedy Disposal of Revenue Cases</strong> &mdash; Streamline court hierarchy, reduce delays, introduce time-bound procedures.</p>
+    <p><strong>(5) Protection of Tenure Holders</strong> &mdash; Continue protective provisions for Bhumidhars against arbitrary ejectment.</p>
+    <p><strong>(6) Protection of SC/ST Land Rights</strong> &mdash; Strengthen restrictions on transfer of SC/ST land to non-SC/ST persons.</p>
+    <p><strong>(7) Efficient Revenue Administration</strong> &mdash; Clearly define powers and duties of each level of revenue officer.</p>
+    <p><strong>(8) Transparency and Accountability</strong> &mdash; Public access to land records, accountability of revenue officers.</p>
+    <p><strong>(9) Uniform Application of Law</strong> &mdash; Eliminate inconsistencies from multiple statutes.</p>
+
+    <h3>&#128200; Whether the Code has Succeeded?</h3>
+    <h4>&#9989; Successes:</h4>
+    <ol>
+        <li><strong>Single Unified Law</strong> &mdash; Successfully replaced multiple fragmented legislations</li>
+        <li><strong>Computerization</strong> &mdash; Land records digitized in most districts (Bhulekh Portal)</li>
+        <li><strong>Simplified Mutation</strong> &mdash; Process more transparent and accessible</li>
+        <li><strong>Online Access</strong> &mdash; Citizens can access Khatauni, Khasra, maps online</li>
+        <li><strong>SC/ST Protection</strong> &mdash; Strengthened provisions for SC/ST land rights</li>
+        <li><strong>Clear Hierarchy</strong> &mdash; Revenue court jurisdictions clearly defined</li>
+        <li><strong>Time-bound Procedures</strong> &mdash; Many procedures now have prescribed limits</li>
+    </ol>
+    <h4>&#10060; Shortcomings:</h4>
+    <ol>
+        <li><strong>Implementation Gaps</strong> &mdash; Many provisions poorly implemented in rural areas</li>
+        <li><strong>Pendency</strong> &mdash; Revenue courts still suffer huge pendency</li>
+        <li><strong>Corruption</strong> &mdash; Ground-level corruption at Tehsil/Lekhpal level continues</li>
+        <li><strong>Digital Divide</strong> &mdash; Rural citizens lack access to digital records</li>
+        <li><strong>Awareness Deficit</strong> &mdash; Many tenure holders unaware of rights</li>
+        <li><strong>Staff Shortage</strong> &mdash; Inadequate Lekhpals and revenue officers</li>
+        <li><strong>Disputes Continue</strong> &mdash; Land disputes remain largest category of litigation</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: U.P. Revenue Code, 2006 &mdash; Before &amp; After</div>
+        <div class="flow-split">
+            <div class="flow-box danger">
+                <strong>&#10060; BEFORE 2006</strong><br>
+                Multiple Acts: Land Revenue Act 1901, U.P.Z.A. &amp; L.R. Act 1950, and many more<br>
+                &#128148; Confusion, Overlap, Delay
+            </div>
+            <div class="flow-box success">
+                <strong>&#9989; AFTER 2006</strong><br>
+                ONE Comprehensive Code<br>
+                &#128154; Unified, Simplified, Modern
+            </div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box highlight">
+            &#127919; OBJECTS ACHIEVED<br>
+            &#9989; Consolidation &#9989; Bhulekh Portal &#9989; Online Records<br>
+            &#9989; SC/ST Protection &#9989; Clear Hierarchy
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box danger">
+            &#9888;&#65039; CHALLENGES REMAINING<br>
+            &#10060; Pendency &#10060; Corruption &#10060; Digital Divide &#10060; Staff Shortage
+        </div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The U.P. Revenue Code, 2006 is a <strong>progressive and forward-looking legislation</strong> that has achieved significant success in consolidation, digitization, and providing a clear legal framework. The <strong>Bhulekh online portal</strong> and computerized Khatauni are major achievements. However, the Code has not yet fully achieved its objects of speedy justice and corruption-free administration. The Code represents the <strong>right vision</strong>; what is needed now is political will and administrative commitment. It forms part of India's broader journey including <strong>Digital India</strong>, <strong>NLRMP</strong>, and <strong>SVAMITVA scheme</strong> towards modern land governance.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 10 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 10</span>
+    <h2 class="topic-title">Appeal &amp; Revision in Revenue Matters</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is Appeal? What are the grounds of appeal? How appeal is different from revision in revenue matters?
+        <span class="pyq-tag">2023 Q5</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p><strong>Appeal</strong> and <strong>Revision</strong> are two important remedial mechanisms in the revenue court system. They allow aggrieved parties to challenge adverse orders. Appeal is a <strong>substantive right</strong> available as a matter of right, while revision is a <strong>discretionary power</strong> to correct errors of law or jurisdiction.</p>
+    <p>Provisions in <strong>Sections 210-230 of U.P. Revenue Code, 2006</strong>. Linked with <strong>Article 136</strong> (SLP), <strong>Article 226</strong> (Writ jurisdiction), and CPC principles.</p>
+
+    <h3>&#128214; What is Appeal?</h3>
+    <p>An <strong>Appeal</strong> is a proceeding by which an aggrieved party seeks relief from a higher court by having the lower court's order reviewed, modified, or reversed.</p>
+    <p><strong>Key Characteristics:</strong></p>
+    <ul>
+        <li>Matter of <strong>right</strong> (where statute provides)</li>
+        <li>Examines both <strong>questions of fact and law</strong></li>
+        <li>Entire case <strong>re-heard</strong> on merits</li>
+        <li>Court can <strong>substitute its own decision</strong></li>
+        <li>Must be filed within <strong>prescribed limitation</strong> (usually 30-90 days)</li>
+    </ul>
+
+    <h3>&#9878; Grounds of Appeal</h3>
+    <ol>
+        <li><strong>Error of Law</strong> &mdash; Wrong legal provisions applied or law misinterpreted</li>
+        <li><strong>Error of Fact</strong> &mdash; Findings perverse or not supported by evidence</li>
+        <li><strong>Violation of Natural Justice</strong> &mdash; No proper notice or hearing</li>
+        <li><strong>Jurisdictional Error</strong> &mdash; Court exceeded or lacked jurisdiction</li>
+        <li><strong>Irregularity in Procedure</strong> &mdash; Prescribed procedure not followed</li>
+        <li><strong>New Evidence</strong> &mdash; Important evidence discovered that could not be produced earlier</li>
+        <li><strong>Excessive/Inadequate Relief</strong> &mdash; Disproportionate relief granted</li>
+    </ol>
+
+    <h3>&#128270; What is Revision?</h3>
+    <p><strong>Revision</strong> is the power of a superior court to examine the record of a subordinate court's decision for <strong>legality, regularity, or propriety</strong>.</p>
+    <p><strong>Key Characteristics:</strong></p>
+    <ul>
+        <li><strong>Discretionary power</strong> (not a right)</li>
+        <li>Generally only <strong>questions of law or jurisdiction</strong></li>
+        <li>Available where <strong>no appeal lies</strong></li>
+        <li>Does not re-appreciate evidence</li>
+        <li>Can be exercised <strong>suo motu</strong> or on application</li>
+    </ul>
+
+    <h3>&#128203; Difference Between Appeal and Revision</h3>
+    <table>
+        <tr><th>Basis</th><th>Appeal</th><th>Revision</th></tr>
+        <tr><td><strong>Nature</strong></td><td>Matter of right</td><td>Discretionary power</td></tr>
+        <tr><td><strong>Scope</strong></td><td>Questions of fact AND law</td><td>Generally law/jurisdiction only</td></tr>
+        <tr><td><strong>Initiation</strong></td><td>Aggrieved party only</td><td>Party OR Court suo motu</td></tr>
+        <tr><td><strong>Re-hearing</strong></td><td>Complete re-hearing on merits</td><td>Limited to legality, regularity</td></tr>
+        <tr><td><strong>Evidence</strong></td><td>Can re-appreciate evidence</td><td>Generally does not</td></tr>
+        <tr><td><strong>Grounds</strong></td><td>Wide &mdash; fact, law, procedure</td><td>Narrow &mdash; jurisdiction, illegality</td></tr>
+        <tr><td><strong>Availability</strong></td><td>Where statute provides</td><td>Where no appeal lies</td></tr>
+        <tr><td><strong>Court's Power</strong></td><td>Can substitute own decision</td><td>Set aside, modify, or remand</td></tr>
+        <tr><td><strong>Limitation</strong></td><td>Strict time limit</td><td>More relaxed (but time-bound)</td></tr>
+        <tr><td><strong>Section</strong></td><td>Sec 210-220, Revenue Code</td><td>Sec 221-225, Revenue Code</td></tr>
+    </table>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Appeal vs. Revision</div>
+        <div class="flow-box">&#9878;&#65039; ORDER PASSED BY REVENUE COURT</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box success">
+                <strong>&#128203; APPEAL</strong><br>
+                &#9989; Right of party<br>
+                &#128270; Scope: Fact + Law<br>
+                &#128257; Full Re-hearing<br>
+                &#9878;&#65039; Can substitute decision<br>
+                &#9200; Strict limitation
+            </div>
+            <div class="flow-box purple">
+                <strong>&#128270; REVISION</strong><br>
+                &#9878;&#65039; Discretion of Court<br>
+                &#128270; Scope: Law + Jurisdiction<br>
+                &#128203; Limited review<br>
+                &#8634; Set aside/remand<br>
+                &#9200; Where no appeal lies
+            </div>
+        </div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Hari Shankar v. Rao Girdhari Lal (AIR 1963 SC)</span> &mdash; Distinguished appeal from revision; revisional jurisdiction to be exercised sparingly.</div>
+        <div class="case"><span class="case-name">2. Board of Revenue v. Mahant Ram Das (1968 SC)</span> &mdash; Revisional power limited to correcting errors of law; no re-appreciation of evidence.</div>
+        <div class="case"><span class="case-name">3. Dattu v. State of Maharashtra (1977 SC)</span> &mdash; Revision is not a substitute for appeal; cannot convert revisional court into appellate court.</div>
+        <div class="case"><span class="case-name">4. Ram Bharosey v. Board of Revenue (1981 All)</span> &mdash; Must exhaust appellate remedy before invoking revisional jurisdiction.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Appeal and Revision are both <strong>essential safeguards</strong> in the revenue system ensuring justice and correctness. Appeal provides a <strong>comprehensive remedy</strong> with full re-hearing, while revision serves as a <strong>corrective mechanism</strong> for errors of law and jurisdiction. The U.P. Revenue Code, 2006 clearly defines both remedies. Understanding the distinction is crucial &mdash; filing the wrong remedy can result in dismissal and loss of rights.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 11 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 11</span>
+    <h2 class="topic-title">Boundary Marks &amp; Boundary Disputes</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What are Revenue Courts? Describe the hierarchy of Revenue Courts and their jurisdiction. Also explain boundary marks and boundary disputes under U.P. Revenue Code, 2006.
+        <span class="pyq-tag">2023 Q10</span><span class="pyq-tag">2024 Q4</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>Revenue Courts are <strong>specialized courts</strong> under the U.P. Revenue Code, 2006 to adjudicate land, revenue, tenancy, and agrarian disputes. Unlike civil courts under CPC, revenue courts operate under a distinct framework with simplified procedures suitable for agricultural matters. The system provides <strong>quick, accessible, and inexpensive justice</strong> to rural populations.</p>
+    <p>Boundary marks and boundary disputes are common issues in revenue courts, governed by <strong>Sections 37-42 of U.P. Revenue Code, 2006</strong>.</p>
+
+    <h3>&#127963;&#65039; Hierarchy of Revenue Courts</h3>
+    <table>
+        <tr><th>Level</th><th>Court</th><th>Original Jurisdiction</th><th>Appellate Jurisdiction</th></tr>
+        <tr><td>1</td><td>Asst. Collector/Tehsildar</td><td>Mutation, minor ejectment, boundary</td><td>&mdash;</td></tr>
+        <tr><td>2</td><td>Sub-Divisional Officer (SDO)</td><td>Land-use conversion, ejectment</td><td>Appeals from Tehsildar</td></tr>
+        <tr><td>3</td><td>Collector/Addl. Collector</td><td>Settlement, ceiling cases</td><td>Appeals from SDO</td></tr>
+        <tr><td>4</td><td>Commissioner/Addl. Commissioner</td><td>Certain revenue matters</td><td>Appeals from Collector</td></tr>
+        <tr><td>5</td><td>Board of Revenue</td><td>References, transfers</td><td>Appeals + Revision</td></tr>
+        <tr><td>Above</td><td>High Court (Art. 226/227)</td><td>Writ Jurisdiction only</td><td>&mdash;</td></tr>
+    </table>
+
+    <h3>&#128205; Boundary Marks</h3>
+    <p><strong>Boundary marks</strong> are physical markers placed on land to demarcate the limits of each plot or holding. They are essential for preventing boundary disputes between neighbouring landholders.</p>
+    <p><strong>Types of Boundary Marks:</strong></p>
+    <ul>
+        <li><strong>Pillars (Kham)</strong> &mdash; Stone or concrete pillars at corners</li>
+        <li><strong>Ridges (Mend)</strong> &mdash; Raised earthen ridges between plots</li>
+        <li><strong>Trees</strong> &mdash; Trees planted at boundary points</li>
+        <li><strong>Ditches/Drains</strong> &mdash; Natural or artificial drains</li>
+        <li><strong>Walls/Fences</strong> &mdash; Permanent structures on boundaries</li>
+    </ul>
+    <p><strong>Legal Provisions:</strong></p>
+    <ul>
+        <li>Every tenure holder is <strong>bound to maintain boundary marks</strong> of his holding</li>
+        <li><strong>Destruction or removal</strong> of boundary marks is an offence punishable with fine</li>
+        <li>The <strong>Lekhpal</strong> is responsible for periodic inspection of boundary marks</li>
+        <li>Revenue court can order <strong>restoration</strong> of destroyed boundary marks</li>
+    </ul>
+
+    <h3>&#9878; Boundary Disputes</h3>
+    <p>Boundary disputes arise when two neighbouring landholders disagree about the exact limits of their respective holdings. These are among the most common disputes in revenue courts.</p>
+    <p><strong>Causes:</strong></p>
+    <ol>
+        <li>Destruction or shifting of boundary marks</li>
+        <li>Encroachment by neighbouring landholder</li>
+        <li>Errors in survey/measurement</li>
+        <li>Natural changes (river erosion, flooding)</li>
+        <li>Fraudulent manipulation of boundary marks</li>
+    </ol>
+    <p><strong>Resolution Procedure:</strong></p>
+    <ol>
+        <li><strong>Application</strong> &mdash; Aggrieved party files before Tehsildar/Asst. Collector</li>
+        <li><strong>Survey</strong> &mdash; Court directs Lekhpal/Amin to conduct fresh survey and measurement</li>
+        <li><strong>Comparison</strong> &mdash; Compares present boundaries with revenue maps (Shajra/village map)</li>
+        <li><strong>Hearing</strong> &mdash; Both parties heard; evidence examined</li>
+        <li><strong>Order</strong> &mdash; Court fixes boundaries based on records and survey</li>
+        <li><strong>Demarcation</strong> &mdash; New boundary marks erected on spot</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Boundary Dispute Resolution</div>
+        <div class="flow-box danger">&#9888;&#65039; BOUNDARY DISPUTE ARISES (Encroachment/Shifting/Destruction)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128221; Application before Tehsildar/Asst. Collector</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128207; Court directs Fresh Survey &amp; Measurement by Lekhpal/Amin</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box highlight">&#128506; Comparison with Revenue Maps (Shajra) + Village Records</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#9878;&#65039; Hearing of Both Parties + Evidence</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#9989; Court FIXES Boundaries based on Records &amp; Survey</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#128205; New Boundary Marks Erected on Spot</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Ram Sarup v. State of U.P. (1972)</span> &mdash; Revenue courts have exclusive jurisdiction in boundary disputes between landholders.</div>
+        <div class="case"><span class="case-name">2. Tej Bahadur v. Board of Revenue (1985)</span> &mdash; Revenue maps (Shajra) are primary evidence in boundary disputes.</div>
+        <div class="case"><span class="case-name">3. Munshi Ram v. State of U.P. (1990)</span> &mdash; Destruction of boundary marks is punishable; courts must order restoration.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The revenue court hierarchy provides a <strong>well-structured, multi-tiered system</strong> for accessible justice in land matters. Boundary marks are essential for preventing land disputes, and the law provides clear mechanisms for their maintenance and restoration. The U.P. Revenue Code, 2006 has streamlined both the court hierarchy and boundary dispute resolution through time-bound procedures and reliance on scientific survey methods.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 12 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 12</span>
+    <h2 class="topic-title">Consolidation of Holdings Act, 1953</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is Consolidation of Holdings? Discuss its objects, procedure, and effects.
+        <span class="pyq-tag">2022 Q9</span><span class="pyq-tag">2024 Q8</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p><strong>Consolidation of Holdings (Chakbandi)</strong> is the process by which small, fragmented, and scattered plots of land belonging to a single owner are consolidated into one or a few compact blocks. Governed by the <strong>U.P. Consolidation of Holdings Act, 1953</strong>.</p>
+    <p>Due to law of succession (equal partition among heirs), agricultural land has become extremely fragmented over generations. A farmer may own 5-10 scattered plots, making efficient farming impossible. Consolidation remedies this by rearranging ownership so each farmer gets a compact block of equivalent value.</p>
+    <p>Linked with <strong>Article 39(b)</strong> (equitable distribution), <strong>Article 48</strong> (organization of agriculture), and agricultural modernization goals.</p>
+
+    <h3>&#127919; Objects of Consolidation</h3>
+    <ol>
+        <li><strong>Prevention of Fragmentation</strong> &mdash; Prevent further subdivision of agricultural land</li>
+        <li><strong>Compact Holdings</strong> &mdash; Provide each landowner with a contiguous block</li>
+        <li><strong>Economic Farming</strong> &mdash; Enable modern, mechanized, efficient farming</li>
+        <li><strong>Proper Irrigation</strong> &mdash; Facilitate irrigation planning and water management</li>
+        <li><strong>Updated Land Records</strong> &mdash; Prepare accurate records after consolidation</li>
+        <li><strong>Resolution of Disputes</strong> &mdash; Settle boundary and ownership disputes</li>
+        <li><strong>Planned Development</strong> &mdash; Provide land for roads, schools, public facilities</li>
+    </ol>
+
+    <h3>&#128203; Procedure of Consolidation</h3>
+    <p><strong>Step 1: Notification</strong> &mdash; Government notifies the area for consolidation under Section 4.</p>
+    <p><strong>Step 2: Appointment</strong> &mdash; Consolidation Officer and Settlement Officer appointed.</p>
+    <p><strong>Step 3: Survey and Measurement</strong> &mdash; Complete survey of all plots conducted.</p>
+    <p><strong>Step 4: Statement of Principles</strong> &mdash; Principles for rearrangement (Chakbandi scheme) prepared.</p>
+    <p><strong>Step 5: Objections</strong> &mdash; Landowners can file objections within prescribed time.</p>
+    <p><strong>Step 6: Hearing &amp; Confirmation</strong> &mdash; After hearing objections, scheme is confirmed.</p>
+    <p><strong>Step 7: Allotment of New Plots</strong> &mdash; Each landowner allotted compact plot of equivalent value.</p>
+    <p><strong>Step 8: New Records</strong> &mdash; Fresh land records (Khatauni, Khasra, village map) prepared.</p>
+
+    <h3>&#128200; Effects of Consolidation</h3>
+    <ul>
+        <li>Fragmented holdings become <strong>compact blocks</strong></li>
+        <li>Old land records replaced with <strong>new, accurate records</strong></li>
+        <li>All pending boundary disputes <strong>finally settled</strong></li>
+        <li>Land earmarked for <strong>public purposes</strong> (roads, schools)</li>
+        <li>Agricultural <strong>productivity increases</strong> significantly</li>
+        <li><strong>Irrigation planning</strong> becomes feasible</li>
+        <li>Civil courts have <strong>no jurisdiction</strong> during consolidation proceedings (Section 49)</li>
+    </ul>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Consolidation of Holdings Procedure</div>
+        <div class="flow-box danger">&#128680; PROBLEM: Fragmented, Scattered Plots (5-10 plots per farmer)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128220; Step 1: Government NOTIFICATION (Section 4)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128100; Step 2: Consolidation Officer Appointed</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128207; Step 3: Complete SURVEY &amp; MEASUREMENT of all plots</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box highlight">&#128203; Step 4: CHAKBANDI SCHEME (Statement of Principles) Prepared</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128276; Step 5-6: Objections &#8594; Hearing &#8594; Confirmation</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#127966;&#65039; Step 7: NEW COMPACT PLOTS Allotted (Equivalent Value)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#128203; Step 8: FRESH LAND RECORDS Prepared</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#9989; RESULT: Compact, Productive, Irrigable Holdings</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Dharam Pal v. Deputy Director of Consolidation (1979 All)</span> &mdash; Consolidation proceedings are comprehensive; all land disputes settled within them.</div>
+        <div class="case"><span class="case-name">2. Ram Nath v. Consolidation Officer (1985)</span> &mdash; Civil courts have no jurisdiction over matters within scope of consolidation proceedings.</div>
+        <div class="case"><span class="case-name">3. Badri Prasad v. Dy. Director of Consolidation (1978 SC)</span> &mdash; Long possession can be considered during consolidation for determination of rights.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Consolidation of Holdings is a <strong>revolutionary agrarian reform</strong> transforming fragmented holdings into compact, productive units. While time-consuming and often contentious, its long-term benefits for agricultural productivity are undeniable. The U.P. Consolidation of Holdings Act, 1953 read with the U.P. Revenue Code, 2006 provides a comprehensive framework. The process also serves as a mechanism for finalizing land records and settling all pending disputes in one comprehensive exercise.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 13 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 13</span>
+    <h2 class="topic-title">Asami &mdash; Who Becomes Asami</h2>
+    <div class="question-box">
+        <strong>Q:</strong> Who is Asami? Discuss the rights, liabilities, and grounds for ejectment of Asami under U.P.Z.A. &amp; L.R. Act, 1950.
+        <span class="pyq-tag">2022 Q5</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>Under the U.P. Zamindari Abolition and Land Reforms Act, 1950, an <strong>Asami</strong> is a person who holds land from a Bhumidhar and pays rent to him. An Asami is the <strong>lowest category of tenure holder</strong> under the Act. The term comes from the Arabic word meaning "one who occupies" or "tenant".</p>
+    <p>After Zamindari abolition, the tenure system was simplified into: Bhumidhar (with transferable rights), Bhumidhar (with non-transferable rights), and Asami. The Asami occupies a position similar to that of a tenant in landlord-tenant law.</p>
+
+    <h3>&#128100; Who Becomes Asami?</h3>
+    <p>Under the U.P.Z.A. &amp; L.R. Act, the following persons are Asamis:</p>
+    <ol>
+        <li>A person who holds land <strong>from a Bhumidhar</strong> under a lease or agreement to pay rent</li>
+        <li>A person admitted to occupation of land by the <strong>Gaon Sabha</strong> on payment of rent</li>
+        <li>A sub-tenant or person holding land from a Bhumidhar with permission</li>
+        <li>Persons who were <strong>non-occupancy tenants</strong> under old law who did not acquire Bhumidhari rights</li>
+        <li>Any person permitted to use Gaon Sabha land for <strong>specific purposes</strong></li>
+    </ol>
+
+    <h3>&#9989; Rights of Asami</h3>
+    <ol>
+        <li><strong>Right to Cultivate</strong> &mdash; Cultivate the land during tenure period</li>
+        <li><strong>Right to Enjoy Produce</strong> &mdash; Entitled to all produce of cultivation</li>
+        <li><strong>Right to Make Improvements</strong> &mdash; With Bhumidhar's consent</li>
+        <li><strong>Right Against Arbitrary Ejectment</strong> &mdash; Can only be ejected on specific grounds</li>
+        <li><strong>Right to Compensation</strong> &mdash; For improvements upon ejectment</li>
+        <li><strong>Right to Peaceful Possession</strong> &mdash; During tenure period</li>
+    </ol>
+
+    <h3>&#128683; Liabilities of Asami</h3>
+    <ol>
+        <li>Must <strong>pay rent</strong> to the Bhumidhar regularly</li>
+        <li><strong>Cannot sublet</strong> the land to any other person</li>
+        <li>Cannot use land for <strong>non-agricultural purposes</strong> without permission</li>
+        <li>Must not cause <strong>material damage</strong> to the land</li>
+        <li><strong>Cannot deny the title</strong> of the Bhumidhar (principle of estoppel)</li>
+        <li>Must maintain the land in <strong>good condition</strong></li>
+        <li>Cannot make <strong>permanent structures</strong> without permission</li>
+    </ol>
+
+    <h3>&#128683; Grounds for Ejectment of Asami (Section 210)</h3>
+    <ol>
+        <li><strong>Non-payment of Rent</strong> &mdash; Default in payment of rent</li>
+        <li><strong>Subletting</strong> &mdash; Unauthorized subletting of land</li>
+        <li><strong>Material Damage</strong> &mdash; Causing deterioration to land</li>
+        <li><strong>Non-Agricultural Use</strong> &mdash; Unauthorized change of use</li>
+        <li><strong>Denial of Title</strong> &mdash; Denying Bhumidhar's title</li>
+        <li><strong>Breach of Conditions</strong> &mdash; Material breach of tenancy conditions</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Asami &mdash; Rights, Liabilities &amp; Ejectment</div>
+        <div class="flow-box highlight">
+            &#128100; ASAMI (Tenant) &mdash; Lowest Tenure Holder<br>
+            Holds land FROM Bhumidhar | Pays Rent
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box success">
+                <strong>&#9989; RIGHTS</strong><br>
+                &#128104;&#8205;&#127806; Cultivate<br>
+                &#127805; Enjoy Produce<br>
+                &#128170; Improvements (with consent)<br>
+                &#128274; Protection from arbitrary ejectment<br>
+                &#128176; Compensation on ejectment
+            </div>
+            <div class="flow-box danger">
+                <strong>&#10060; LIABILITIES</strong><br>
+                &#128176; Pay Rent<br>
+                &#128683; Cannot Sublet<br>
+                &#127966;&#65039; Agricultural use only<br>
+                &#128275; Cannot deny Bhumidhar's title<br>
+                &#128167; Must not damage land
+            </div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box danger">
+            <strong>&#128683; GROUNDS FOR EJECTMENT (Section 210)</strong><br>
+            Non-payment of Rent | Subletting | Material Damage | Non-Agri Use | Denial of Title | Breach
+        </div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Bhagwan Din v. State of U.P. (1975)</span> &mdash; Asami violating tenancy conditions can be lawfully ejected through due process.</div>
+        <div class="case"><span class="case-name">2. Ram Kumar v. Board of Revenue (1980)</span> &mdash; Asami cannot sublet; any subletting is ground for ejectment.</div>
+        <div class="case"><span class="case-name">3. Smt. Kalawati v. DDC (1987)</span> &mdash; Asami who denies landlord's title is estopped and liable for ejectment.</div>
+        <div class="case"><span class="case-name">4. Shiv Prasad v. State of U.P. (2010)</span> &mdash; Asami holds limited rights; cannot claim permanent ownership.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>The Asami occupies the lowest rung of the tenure system under the U.P.Z.A. &amp; L.R. Act. While enjoying protection against arbitrary ejectment and certain cultivation rights, the Asami is bound by significant liabilities including regular rent payment and restriction on subletting. The concept of Asami ensures that agricultural land is used productively while maintaining a fair balance between the rights of the Bhumidhar (landowner) and the tenant cultivator. The provisions relating to Asami must be read with the <strong>Transfer of Property Act, 1882</strong> and the general principles of landlord-tenant law.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 14 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 14</span>
+    <h2 class="topic-title">Record of Rights vs Annual Register (Khatauni &amp; Khasra)</h2>
+    <div class="question-box">
+        <strong>Q:</strong> What is Khatauni? What is Khasra? Explain the importance of Record of Rights and distinguish between various land records.
+        <span class="pyq-tag">2022 Q8</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>Land records form the <strong>backbone of the revenue administration system</strong>. They contain detailed information about ownership, possession, area, tenure, and rights. In Uttar Pradesh, primary land records are <strong>Khatauni</strong>, <strong>Khasra</strong>, and <strong>Record of Rights (Wajib-ul-Arz)</strong>. Maintained by Lekhpal under Tehsildar's supervision, governed by <strong>U.P. Revenue Code, 2006</strong>.</p>
+
+    <h3>&#128203; Khatauni (Register of Holdings)</h3>
+    <p><strong>Definition:</strong> Register maintaining name of every landholder, nature of tenure, area held, and revenue payable.</p>
+    <p><strong>Contents:</strong></p>
+    <ol>
+        <li>Name of tenure holder (Bhumidhar/Asami) + Father's/Husband's name</li>
+        <li>Caste and category</li>
+        <li>Plot numbers (Khasra numbers) held</li>
+        <li>Area of each plot</li>
+        <li>Nature of tenure (transferable/non-transferable/Asami)</li>
+        <li>Land revenue payable</li>
+        <li>Crops grown (Fasli details)</li>
+        <li>Encumbrances (mortgage, charge)</li>
+    </ol>
+    <p><strong>Preparation:</strong> Updated annually by Lekhpal during <strong>Kharif and Rabi</strong> crop seasons.</p>
+    <p><strong>Legal Significance:</strong> Presumption of correctness under <strong>Section 35, Evidence Act</strong> (now BSA 2023, Section 32). Primary document for proving landholding.</p>
+
+    <h3>&#128203; Khasra (Plot-wise Register)</h3>
+    <p><strong>Definition:</strong> Plot-wise register recording details of each individual plot in the village.</p>
+    <p><strong>Contents:</strong></p>
+    <ol>
+        <li>Khasra Number (unique plot number)</li>
+        <li>Area of the plot</li>
+        <li>Name of holder/cultivator</li>
+        <li>Nature of soil (irrigated/unirrigated)</li>
+        <li>Source of irrigation</li>
+        <li>Crop grown each season</li>
+        <li>Nature of land use (agricultural/non-agricultural)</li>
+        <li>Trees standing on plot</li>
+        <li>Boundaries</li>
+    </ol>
+    <p><strong>Preparation:</strong> Prepared during Settlement Operations; updated annually.</p>
+
+    <h3>&#128203; Record of Rights (Wajib-ul-Arz)</h3>
+    <p><strong>Definition:</strong> Comprehensive document prepared at time of land settlement recording all rights, customs, and obligations.</p>
+    <p><strong>Contents:</strong></p>
+    <ol>
+        <li>Rights of tenure holders</li>
+        <li>Customary rights of village community</li>
+        <li>Rights of way and easements</li>
+        <li>Grazing rights</li>
+        <li>Water rights</li>
+        <li>Succession rules</li>
+        <li>Village boundary descriptions</li>
+    </ol>
+    <p><strong>Legal Significance:</strong> Presumption of correctness. Serves as fundamental record of all community rights.</p>
+
+    <h3>&#128203; Key Differences</h3>
+    <table>
+        <tr><th>Basis</th><th>Khatauni</th><th>Khasra</th><th>Record of Rights</th></tr>
+        <tr><td><strong>Focus</strong></td><td>Person-wise (holder)</td><td>Plot-wise (land)</td><td>Community rights</td></tr>
+        <tr><td><strong>Records</strong></td><td>Who holds what</td><td>Details of each plot</td><td>All rights &amp; customs</td></tr>
+        <tr><td><strong>Updated</strong></td><td>Annually (Kharif/Rabi)</td><td>Annually</td><td>At Settlement</td></tr>
+        <tr><td><strong>Maintained by</strong></td><td>Lekhpal</td><td>Lekhpal</td><td>Settlement Officer</td></tr>
+        <tr><td><strong>Purpose</strong></td><td>Revenue collection</td><td>Crop/soil information</td><td>Record all rights</td></tr>
+        <tr><td><strong>Available Online</strong></td><td>Yes (Bhulekh)</td><td>Yes (Bhulekh)</td><td>Partially</td></tr>
+    </table>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Land Records System</div>
+        <div class="flow-box highlight">&#128203; LAND RECORDS OF UTTAR PRADESH</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-grid-3">
+            <div class="flow-box success">
+                <strong>&#128100; KHATAUNI</strong><br>
+                Person-wise<br>
+                Who holds what land<br>
+                Revenue payable<br>
+                Updated: Annually
+            </div>
+            <div class="flow-box">
+                <strong>&#127966;&#65039; KHASRA</strong><br>
+                Plot-wise<br>
+                Area, soil, crop<br>
+                Boundaries<br>
+                Updated: Annually
+            </div>
+            <div class="flow-box purple">
+                <strong>&#128220; RECORD OF RIGHTS</strong><br>
+                (Wajib-ul-Arz)<br>
+                Community rights<br>
+                Customs, easements<br>
+                Updated: At Settlement
+            </div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128187; All Available on BHULEKH PORTAL (Online Access)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#9878;&#65039; Evidentiary Value: Presumption under Sec 35, Evidence Act (rebuttable)</div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Smt. Sawarni v. Inder Kaur (AIR 1996 SC)</span> &mdash; Entries in revenue records relevant but not conclusive proof of title.</div>
+        <div class="case"><span class="case-name">2. Baldev Singh v. State of Punjab (AIR 2003 SC)</span> &mdash; Revenue record entries are fiscal in nature; do not create title.</div>
+        <div class="case"><span class="case-name">3. Municipal Board v. State of U.P. (1985)</span> &mdash; Revenue records are ministerial documents maintained for revenue purposes.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Land records (Khatauni, Khasra, Record of Rights) are <strong>indispensable documents</strong> in the revenue system. They serve as foundation for revenue collection, mutation, transfer, and dispute resolution. The U.P. Revenue Code, 2006 has introduced computerization through the <strong>Bhulekh portal</strong> for transparency and accessibility. Understanding these records is essential as they form the basis of all land-related litigation in revenue courts. Remember: these records carry <strong>presumption of correctness</strong> but are not conclusive proof of title.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 15 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 15</span>
+    <h2 class="topic-title">Conversion of Land Use</h2>
+    <div class="question-box">
+        <strong>Q:</strong> If a Tenure Holder uses his holding for Industrial, Commercial and Residential purpose, how can he get its land-use converted? Describe the procedure of conversion of land use under U.P. Revenue Code, 2006.
+        <span class="pyq-tag">2024 Q7</span>
+    </div>
+
+    <h3>&#128220; Introduction</h3>
+    <p>In India, agricultural land is a precious resource regulated by law. Under the U.P. Revenue Code, <strong>agricultural land cannot be used for non-agricultural purposes</strong> without obtaining permission for <strong>conversion of land use (Bhumi Upyog Parivartan)</strong>. Provisions in <strong>Sections 80 and 143 of U.P. Revenue Code, 2006</strong>.</p>
+    <p>With increasing urbanization and industrialization, demand for converting agricultural land grows. The law provides a systematic procedure to balance development needs with agricultural land protection. Any unauthorized use is a <strong>violation of law</strong> leading to ejectment and penalties.</p>
+
+    <h3>&#128203; When is Conversion Required?</h3>
+    <ol>
+        <li><strong>Industrial Purpose</strong> &mdash; Factories, manufacturing units, workshops</li>
+        <li><strong>Commercial Purpose</strong> &mdash; Shops, markets, offices, warehouses</li>
+        <li><strong>Residential Purpose</strong> &mdash; Houses, colonies, apartments</li>
+        <li><strong>Institutional Purpose</strong> &mdash; Schools, hospitals, religious institutions</li>
+        <li><strong>Any Non-Agricultural Purpose</strong> &mdash; Brick kilns, petrol pumps, etc.</li>
+    </ol>
+
+    <h3>&#9878; Procedure for Conversion (Sections 80 &amp; 143, U.P. Revenue Code)</h3>
+    <p><strong>Step 1: Application by Tenure Holder</strong> &mdash; Filed before <strong>SDO or District Magistrate/Collector</strong> with details of land, current use, proposed use, and justification.</p>
+    <p><strong>Step 2: Verification by Revenue Authorities</strong> &mdash; SDO/Collector directs Lekhpal/Tehsildar to verify: legitimacy of holder, agricultural status, Master Plan compliance, revenue records status.</p>
+    <p><strong>Step 3: Public Notice</strong> &mdash; Published inviting objections from neighbouring landholders, Gram Panchayat, and others.</p>
+    <p><strong>Step 4: Hearing of Objections</strong> &mdash; Authority hears both sides if objections filed.</p>
+    <p><strong>Step 5: Payment of Conversion Fee (Rupantaran Shulk)</strong> &mdash; If approved, prescribed <strong>conversion charges</strong> paid (varying by location and purpose).</p>
+    <p><strong>Step 6: Order of Conversion</strong> &mdash; Competent authority passes order permitting conversion, subject to conditions.</p>
+    <p><strong>Step 7: Entry in Revenue Records</strong> &mdash; Records updated to reflect change from agricultural to non-agricultural use.</p>
+
+    <h3>&#9888;&#65039; Consequences of Unauthorized Conversion</h3>
+    <ol>
+        <li><strong>Ejectment</strong> &mdash; Person can be ejected from land</li>
+        <li><strong>Penalty/Fine</strong> &mdash; Monetary penalty imposed</li>
+        <li><strong>Restoration</strong> &mdash; Land ordered to be restored to agricultural use</li>
+        <li><strong>Criminal Prosecution</strong> &mdash; In certain cases, criminal proceedings</li>
+    </ol>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Conversion of Land Use Procedure</div>
+        <div class="flow-box">&#127966;&#65039; AGRICULTURAL LAND (Bhumidhar wants to change use)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128221; Step 1: APPLICATION to SDO/Collector (Details + Justification)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128269; Step 2: VERIFICATION by Lekhpal/Tehsildar (Title + Compliance)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#128276; Step 3: PUBLIC NOTICE (Objections Invited)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box">&#9878;&#65039; Step 4: HEARING of Objections (If Any)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-split">
+            <div class="flow-box success">&#9989; APPROVED</div>
+            <div class="flow-box danger">&#10060; REJECTED</div>
+        </div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box highlight">&#128176; Step 5: Pay CONVERSION FEE (Rupantaran Shulk)</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-box success">&#128203; Step 6-7: ORDER Passed + Revenue Records Updated</div>
+        <div class="flow-arrow">&#11015;&#65039;</div>
+        <div class="flow-grid-3">
+            <div class="flow-box">&#127963;&#65039; Industrial Use</div>
+            <div class="flow-box">&#127978;&#65039; Commercial Use</div>
+            <div class="flow-box">&#127968; Residential Use</div>
+        </div>
+    </div>
+
+    <!-- CASE LAWS -->
+    <div class="case-law-box">
+        <h3>&#9878;&#65039; Relevant Case Laws</h3>
+        <div class="case"><span class="case-name">1. Collector v. State of U.P. (2005)</span> &mdash; Agricultural land cannot be used for non-agricultural purposes without due permission; violation attracts ejectment.</div>
+        <div class="case"><span class="case-name">2. Ram Prasad v. SDO (2010 All)</span> &mdash; Conversion fee is mandatory; land use cannot be changed without payment.</div>
+        <div class="case"><span class="case-name">3. Nagar Palika v. State of U.P. (2008)</span> &mdash; Land use conversion must comply with Master Plan and zoning regulations.</div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>Conversion of land use is a <strong>carefully regulated process</strong> balancing development needs with agricultural land protection. The U.P. Revenue Code, 2006 provides a transparent procedure for obtaining permission. No person can use agricultural land for non-agricultural purposes without following this process. This provision is essential for preserving India's agricultural base while allowing planned development. It must be read with the <strong>U.P. Urban Planning and Development Act, 1973</strong> and relevant municipal regulations.</p>
+    </div>
+</div>
+
+
+<!-- ===== TOPIC 16 ===== -->
+<div class="topic-section">
+    <span class="topic-number">TOPIC 16</span>
+    <h2 class="topic-title">Short Notes &mdash; Estate, Abandonment &amp; Surrender, Asami</h2>
+    <div class="question-box">
+        <strong>Q:</strong> Write Short Notes on: (a) Estate (b) Abandonment and Surrender (c) Who becomes Asami?
+        <span class="pyq-tag">2024 Q10</span>
+    </div>
+
+    <!-- (A) ESTATE -->
+    <h3>&#127963;&#65039; (A) ESTATE (Sansthan)</h3>
+    <p><strong>Definition:</strong> Under <strong>Section 3(8) of U.P.Z.A. &amp; L.R. Act, 1950</strong>, "Estate" means any area for which a separate record of rights has been prepared or which has been separately assessed to land revenue. It includes the area held by a Zamindar, Talukdar, or other intermediary.</p>
+    <p><strong>Before Abolition:</strong> Estates were units of land administration held by intermediaries. Each estate was separately assessed to revenue and had its own record of rights.</p>
+    <p><strong>Vesting of Estates:</strong> Under <strong>Section 4</strong>, all estates in U.P. vested in the State Government on <strong>1st July 1952</strong>. This was the mechanism through which Zamindari was abolished.</p>
+    <p><strong>Consequences of Vesting:</strong></p>
+    <ul>
+        <li>All intermediary rights ceased</li>
+        <li>Common lands vested in Gaon Sabha</li>
+        <li>Intermediaries received compensation</li>
+        <li>New tenure classification (Bhumidhar/Asami) created</li>
+    </ul>
+    <p><strong>Case Law:</strong> <em>Raja Surinder Bahadur Singh v. State of U.P. (AIR 1964)</em> &mdash; Once an estate vests in the State, the intermediary loses all rights in the property.</p>
+
+    <hr class="section-divider">
+
+    <!-- (B) ABANDONMENT AND SURRENDER -->
+    <h3>&#128683; (B) ABANDONMENT AND SURRENDER (Parityag evam Samarpit)</h3>
+    <h4>Abandonment:</h4>
+    <p>Refers to the <strong>voluntary relinquishment</strong> of a holding without transferring it to any person. When a tenure holder voluntarily leaves land without intention to return, it is abandonment. Land reverts to Gaon Sabha.</p>
+    <p><strong>Elements of Abandonment:</strong></p>
+    <ol>
+        <li>Physical act of leaving the land</li>
+        <li>Intention to permanently give up holding (<em>animus non revertendi</em>)</li>
+        <li>No transfer to any other person</li>
+    </ol>
+
+    <h4>Surrender:</h4>
+    <p>The <strong>formal giving up</strong> of a holding to the Gaon Sabha or Bhumidhar. Unlike abandonment, surrender is a deliberate, communicated act.</p>
+
+    <h4>Key Differences:</h4>
+    <table>
+        <tr><th>Basis</th><th>Abandonment</th><th>Surrender</th></tr>
+        <tr><td><strong>Nature</strong></td><td>Informal, unilateral</td><td>Formal, communicated</td></tr>
+        <tr><td><strong>Intention</strong></td><td>Inferred from conduct</td><td>Expressly stated</td></tr>
+        <tr><td><strong>Notice</strong></td><td>No formal notice required</td><td>Formal notice/application</td></tr>
+        <tr><td><strong>Effect</strong></td><td>Land reverts to Gaon Sabha</td><td>Land reverts to Bhumidhar/Gaon Sabha</td></tr>
+    </table>
+    <p><strong>Consequences:</strong> In both cases, tenure holder's interest is <strong>extinguished</strong>; land reverts to Gaon Sabha/Bhumidhar; person cannot later claim land back.</p>
+
+    <hr class="section-divider">
+
+    <!-- (C) WHO BECOMES ASAMI -->
+    <h3>&#128100; (C) WHO BECOMES ASAMI</h3>
+    <p><strong>Definition:</strong> An Asami holds land from a Bhumidhar and pays rent. Lowest category of tenure holder.</p>
+    <p><strong>Who becomes Asami:</strong></p>
+    <ol>
+        <li>Person holding land <strong>from Bhumidhar</strong> on payment of rent</li>
+        <li>Person admitted to occupation by <strong>Gaon Sabha</strong></li>
+        <li>Sub-tenant holding with permission</li>
+        <li>Non-occupancy tenants who did not acquire Bhumidhari</li>
+    </ol>
+    <p><strong>Rights:</strong> Cultivate, enjoy produce, improvements (with consent), protection from arbitrary ejectment, compensation on ejectment.</p>
+    <p><strong>Liabilities:</strong> Pay rent, cannot sublet, agricultural use only, cannot deny Bhumidhar's title, must not damage land.</p>
+    <p><strong>Case Law:</strong> <em>Bhagwan Din v. State of U.P. (1975)</em> &mdash; Asami violating tenancy conditions can be lawfully ejected.</p>
+
+    <!-- FLOWCHART -->
+    <div class="flowchart-container">
+        <div class="flowchart-title">&#128506; FLOWCHART: Short Notes Summary</div>
+        <div class="flow-grid-3">
+            <div class="flow-box highlight">
+                <strong>&#127963;&#65039; ESTATE</strong><br>
+                Sec 3(8): Area with separate record of rights<br>
+                &#128197; Vested on 1 July 1952 (Sec 4)<br>
+                &#10145;&#65039; Zamindari Abolished
+            </div>
+            <div class="flow-box success">
+                <strong>&#128683; ABANDONMENT vs SURRENDER</strong><br>
+                Abandonment: Informal, inferred<br>
+                Surrender: Formal, expressed<br>
+                Both: Interest extinguished<br>
+                &#10145;&#65039; Land reverts to Gaon Sabha
+            </div>
+            <div class="flow-box purple">
+                <strong>&#128100; ASAMI</strong><br>
+                Lowest tenure holder<br>
+                Holds from Bhumidhar<br>
+                Pays rent<br>
+                &#10145;&#65039; Limited rights, many liabilities
+            </div>
+        </div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion-box">
+        <h3>&#9989; Conclusion</h3>
+        <p>These three concepts &mdash; Estate, Abandonment/Surrender, and Asami &mdash; form the <strong>foundational vocabulary</strong> of U.P. Land Laws. Understanding "Estate" explains how Zamindari was abolished; Abandonment and Surrender explain how tenures are extinguished; and Asami completes the tenure classification system. Together, they form an integrated framework that every student of land law must thoroughly understand for comprehensive exam preparation.</p>
+    </div>
+</div>
+
+
+<!-- ===== EXAM TIPS PAGE ===== -->
+<div class="topic-section" style="page-break-before: always;">
+    <h2 class="topic-title" style="text-align:center;">&#128221; Exam Tips for Land Laws</h2>
+    <div class="flowchart-container" style="background:#fff8e1; border-color:#ff8f00;">
+        <div class="flowchart-title" style="background:#fff3e0; color:#e65100;">&#127919; Top 10 Tips for Scoring in Land Laws Exam</div>
+        <table>
+            <tr><th>#</th><th>Tip</th><th>Why It Works</th></tr>
+            <tr><td>1</td><td><strong>Always start with Introduction</strong></td><td>Context, relevant Act/Section, Constitutional link</td></tr>
+            <tr><td>2</td><td><strong>Use Headings &amp; Sub-headings</strong></td><td>Makes answer readable and scorer-friendly</td></tr>
+            <tr><td>3</td><td><strong>Mention 3-4 Case Laws per answer</strong></td><td>Shows depth of knowledge and legal research</td></tr>
+            <tr><td>4</td><td><strong>Draw Flowcharts</strong></td><td>Visual representation impresses examiners</td></tr>
+            <tr><td>5</td><td><strong>Connect with other laws</strong></td><td>Constitution, CPC, Evidence Act &mdash; shows breadth</td></tr>
+            <tr><td>6</td><td><strong>Strong Conclusion</strong></td><td>Summarize + critical analysis + current relevance</td></tr>
+            <tr><td>7</td><td><strong>Simple, clear language</strong></td><td>Be direct; avoid unnecessary jargon</td></tr>
+            <tr><td>8</td><td><strong>Write 2-3 pages per answer</strong></td><td>Cover all aspects thoroughly</td></tr>
+            <tr><td>9</td><td><strong>Mention Section Numbers</strong></td><td>Shows you know the specific law</td></tr>
+            <tr><td>10</td><td><strong>Include Successes AND Criticisms</strong></td><td>Shows balanced, analytical approach</td></tr>
+        </table>
+    </div>
+
+    <div style="text-align:center; margin-top:40px; padding:30px; background:linear-gradient(135deg, #e8f5e9, #c8e6c9); border-radius:15px; border:2px solid #2e7d32;">
+        <p style="font-size:18pt; color:#1b5e20; font-weight:bold;">&#127891; ALL THE BEST FOR YOUR EXAMS!</p>
+        <p style="font-size:12pt; color:#2e7d32;">LLB (3-Year) | 6th Semester | Land Laws | MJPRU</p>
+        <p style="font-size:11pt; color:#424242; margin-top:10px;"><em>"Justice is the first virtue of social institutions." &mdash; John Rawls</em></p>
+    </div>
+</div>
+
+</body>
+</html>
